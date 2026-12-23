@@ -1,0 +1,550 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Thu ngân / POS &amp; In phiếu bếp | Quán Cafe</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3074b904c3dce9ac===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1E6F43',
+        'on-success': '#FFFFFF',
+        'warning': '#A46B0B',
+        'on-warning': '#060606',
+        'light-primary': '#50240A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6B3A1E',
+        'light-on-primary-container': '#EAA581',
+        'light-secondary': '#845400',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB959',
+        'light-on-secondary-container': '#744900',
+        'light-tertiary': '#003639',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004F53',
+        'light-on-tertiary-container': '#82BFC3',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FDF9F4',
+        'light-surface-dim': '#DDD9D5',
+        'light-surface-bright': '#FDF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EE',
+        'light-surface-container': '#F1EDE8',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E6E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#F4DED5',
+        'light-on-surface-variant': '#52443D',
+        'light-outline': '#85746C',
+        'light-outline-variant': '#D7C2B9',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EB',
+        'light-inverse-primary': '#FEB691',
+        'dark-primary': '#FEB691',
+        'dark-on-primary': '#50240A',
+        'dark-primary-container': '#6B3A1E',
+        'dark-on-primary-container': '#EAA581',
+        'dark-secondary': '#FFB959',
+        'dark-on-secondary': '#462B00',
+        'dark-secondary-container': '#9B6400',
+        'dark-on-secondary-container': '#FFF2E7',
+        'dark-tertiary': '#93D1D5',
+        'dark-on-tertiary': '#003739',
+        'dark-tertiary-container': '#004F53',
+        'dark-on-tertiary-container': '#82BFC3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141311',
+        'dark-on-background': '#E6E2DD',
+        'dark-surface': '#141311',
+        'dark-surface-dim': '#141311',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0F0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2B2A27',
+        'dark-surface-container-highest': '#363532',
+        'dark-on-surface': '#E6E2DD',
+        'dark-surface-variant': '#52443D',
+        'dark-on-surface-variant': '#D7C2B9',
+        'dark-outline': '#9F8D85',
+        'dark-outline-variant': '#52443D',
+        'dark-inverse-surface': '#E6E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#875133',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface">
+
+    <!-- Persistent Left Sidebar (Shared Web Admin / POS Shell) -->
+    <aside class="w-64 shrink-0 min-h-screen bg-light-surface-container-lowest border-r border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-xl">
+        <!-- Brand -->
+        <div class="flex items-center gap-gutter-md px-gutter-sm">
+          <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_cafe</span>
+          </div>
+          <div class="min-w-0">
+            <p class="font-headline text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Quán Cafe</p>
+            <p class="font-body text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">POS &amp; Quản trị</p>
+          </div>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Menu quản lý" class="flex flex-col gap-1">
+          <a href="../pos-cashier/PosCashier.html" aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">point_of_sale</span>
+            <span data-design-text-token="label-md">Thu ngân &amp; Bàn (POS)</span>
+          </a>
+          <a href="../admin-menu/AdminMenu.html" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">restaurant_menu</span>
+            <span data-design-text-token="label-md">Quản lý thực đơn</span>
+          </a>
+          <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bar_chart</span>
+            <span data-design-text-token="label-md">Báo cáo doanh thu</span>
+          </a>
+          <a href="../admin-reconciliation/AdminReconciliation.html" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+            <span data-design-text-token="label-md">Giao dịch &amp; Đối soát</span>
+          </a>
+          <a href="../admin-members/AdminMembers.html" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">loyalty</span>
+            <span data-design-text-token="label-md">Hội viên &amp; Voucher</span>
+          </a>
+          <a href="../admin-staff-attendance/AdminStaffAttendance.html" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">admin_panel_settings</span>
+            <span data-design-text-token="label-md">Phân quyền nhân viên</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Staff & Printer Status -->
+      <div class="flex flex-col gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+        <div class="rounded-md bg-light-surface-container-low p-gutter-md flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-success shrink-0" aria-hidden="true"></span>
+          <div class="min-w-0">
+            <p class="font-label text-label-sm text-light-on-surface truncate" data-design-text-token="label-sm">Máy in Bếp / Quầy</p>
+            <p class="font-body text-label-sm text-success truncate" data-design-text-token="label-sm">Sẵn sàng (Tự động)</p>
+          </div>
+        </div>
+        <div class="px-gutter-sm flex items-center justify-between">
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Thu ngân: Lan Anh</span>
+          <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">Ca 1</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main POS Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Top Header -->
+      <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Thu ngân &amp; Quản lý bàn</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Theo dõi đơn QR tại bàn, tự động in phiếu bếp và xác nhận VietQR</p>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <div role="group" aria-label="Ngôn ngữ" class="inline-flex items-center rounded-full bg-light-surface-container-low border border-light-outline-variant p-0.5 shrink-0">
+            <button type="button" data-lang="vi" aria-pressed="true" class="lang-btn px-2 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors">VI</button>
+            <button type="button" data-lang="zh" aria-pressed="false" class="lang-btn px-2 py-0.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors">中文</button>
+            <button type="button" data-lang="en" aria-pressed="false" class="lang-btn px-2 py-0.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors">EN</button>
+          </div>
+          <button type="button" id="reconcile-btn" class="inline-flex items-center gap-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface px-4 py-2 font-label text-label-md hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">fact_check</span>
+            <span data-design-text-token="label-md">Đối soát cuối ngày</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Two-Column Content: Left Table Grid + Right Order & VietQR Panel -->
+      <div class="flex-1 p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left/Center: Alerts & Table Map (7 cols) -->
+        <section aria-label="Sơ đồ bàn và thông báo" class="lg:col-span-7 flex flex-col gap-gutter-lg">
+
+          <!-- Staff Call Alert Strip -->
+          <div id="staff-alert-card" class="rounded-lg bg-light-secondary-container text-light-on-secondary-container px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="material-symbols-outlined text-[22px] shrink-0" aria-hidden="true">notifications_active</span>
+              <div class="min-w-0">
+                <p class="font-label text-label-lg truncate" data-design-text-token="label-lg">Bàn 05 gọi nhân viên: Xin thêm đá / nước lọc</p>
+                <p class="font-body text-label-sm truncate" data-design-text-token="label-sm">Gửi từ Zalo Mini App • 09:28</p>
+              </div>
+            </div>
+            <button type="button" id="dismiss-staff-alert" class="rounded-full bg-light-surface-container-lowest text-light-primary px-3.5 py-1.5 font-label text-label-md shrink-0 hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-md">Đã xử lý</span>
+            </button>
+          </div>
+
+          <!-- Filter Chips -->
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" data-filter="all" aria-pressed="true" class="table-filter px-4 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Tất cả (8)</button>
+            <button type="button" data-filter="qr-pending" aria-pressed="false" class="table-filter px-4 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">Chờ xác nhận VietQR (2)</button>
+            <button type="button" data-filter="serving" aria-pressed="false" class="table-filter px-4 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">Đang phục vụ (3)</button>
+            <button type="button" data-filter="empty" aria-pressed="false" class="table-filter px-4 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">Bàn trống (3)</button>
+          </div>
+
+          <!-- Table Grid -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md">
+            <!-- Bàn 01 -->
+            <button type="button" data-table="Bàn 01" data-status="empty" class="table-tile rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md text-left flex flex-col gap-2 hover:bg-light-surface-container">
+              <div class="flex items-center justify-between">
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Bàn 01</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Trống</span>
+              </div>
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Sẵn sàng</span>
+            </button>
+
+            <!-- Bàn 02 -->
+            <button type="button" data-table="Bàn 02" data-status="serving" class="table-tile rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md text-left flex flex-col gap-2 hover:bg-light-surface-container-low">
+              <div class="flex items-center justify-between">
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Bàn 02</span>
+                <span class="px-2 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm" data-design-text-token="label-sm">Đã in bếp</span>
+              </div>
+              <span class="font-label text-label-lg text-light-primary tabular-nums" data-design-text-token="label-lg">95.000đ</span>
+            </button>
+
+            <!-- Bàn 03 -->
+            <button type="button" data-table="Bàn 03" data-status="empty" class="table-tile rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md text-left flex flex-col gap-2 hover:bg-light-surface-container">
+              <div class="flex items-center justify-between">
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Bàn 03</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Trống</span>
+              </div>
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Sẵn sàng</span>
+            </button>
+
+            <!-- Bàn 04 -->
+            <button type="button" data-table="Bàn 04" data-status="qr-pending" class="table-tile rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md text-left flex flex-col gap-2 hover:bg-light-surface-container-low">
+              <div class="flex items-center justify-between">
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Bàn 04</span>
+                <span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Chờ QR</span>
+              </div>
+              <span class="font-label text-label-lg text-light-primary tabular-nums" data-design-text-token="label-lg">120.000đ</span>
+            </button>
+
+            <!-- Bàn 05 (Selected) -->
+            <button type="button" data-table="Bàn 05" data-status="qr-pending" class="table-tile rounded-lg bg-light-surface-variant border-2 border-light-primary p-gutter-md text-left flex flex-col gap-2 shadow-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Bàn 05</span>
+                <span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Chờ QR</span>
+              </div>
+              <span class="font-label text-label-lg text-light-primary tabular-nums" data-design-text-token="label-lg">68.000đ</span>
+            </button>
+
+            <!-- Bàn 06 -->
+            <button type="button" data-table="Bàn 06" data-status="serving" class="table-tile rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md text-left flex flex-col gap-2 hover:bg-light-surface-container-low">
+              <div class="flex items-center justify-between">
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Bàn 06</span>
+                <span class="px-2 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm" data-design-text-token="label-sm">Đã in bếp</span>
+              </div>
+              <span class="font-label text-label-lg text-light-primary tabular-nums" data-design-text-token="label-lg">45.000đ</span>
+            </button>
+
+            <!-- Bàn 07 -->
+            <button type="button" data-table="Bàn 07" data-status="empty" class="table-tile rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md text-left flex flex-col gap-2 hover:bg-light-surface-container">
+              <div class="flex items-center justify-between">
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Bàn 07</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Trống</span>
+              </div>
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Sẵn sàng</span>
+            </button>
+
+            <!-- Bàn 08 -->
+            <button type="button" data-table="Bàn 08" data-status="serving" class="table-tile rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md text-left flex flex-col gap-2 hover:bg-light-surface-container-low">
+              <div class="flex items-center justify-between">
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Bàn 08</span>
+                <span class="px-2 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm" data-design-text-token="label-sm">Đã in bếp</span>
+              </div>
+              <span class="font-label text-label-lg text-light-primary tabular-nums" data-design-text-token="label-lg">80.000đ</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Right: Active Order, Kitchen Auto-Print & VietQR Verification (5 cols) -->
+        <aside aria-label="Chi tiết đơn và xác nhận thanh toán" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-5 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+          <div class="flex items-start justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+            <div>
+              <h2 id="selected-table-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Bàn 05 • #DH001234</h2>
+              <p class="font-body text-label-sm text-light-on-surface-variant mt-0.5" data-design-text-token="label-sm">Khách QR • Nguyễn Minh Anh (VIP)</p>
+            </div>
+            <span id="pos-status-badge" data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center justify-center px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0">
+              <span data-design-text-token="label-sm">Chờ xác nhận VietQR</span>
+            </span>
+          </div>
+
+          <!-- Order Items -->
+          <div class="flex flex-col gap-gutter-sm divide-y divide-light-outline-variant">
+            <div class="flex items-center justify-between py-2">
+              <div>
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">1x Cà phê sữa đá (M)</p>
+                <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Vừa đường • Vừa đá</p>
+              </div>
+              <span class="font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">35.000đ</span>
+            </div>
+            <div class="flex items-center justify-between py-2">
+              <div>
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">1x Trà đào cam sả (M)</p>
+                <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Ít đường • Vừa đá</p>
+              </div>
+              <span class="font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">45.000đ</span>
+            </div>
+          </div>
+
+          <!-- Kitchen / Bar Auto-Print Ticket Box -->
+          <div class="rounded-md bg-light-surface-container-low p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <span class="material-symbols-outlined text-[20px] text-success shrink-0" aria-hidden="true">print</span>
+              <div class="min-w-0">
+                <p class="font-label text-label-md text-light-on-surface truncate" data-design-text-token="label-md">Phiếu Bếp / Quầy pha chế</p>
+                <p id="print-status-text" class="font-body text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">Tự động in lúc 09:15 (#KDS-05)</p>
+              </div>
+            </div>
+            <button type="button" id="reprint-btn" class="rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-primary px-3 py-1.5 font-label text-label-sm shrink-0 hover:bg-light-surface-container">
+              <span data-design-text-token="label-sm">In lại</span>
+            </button>
+          </div>
+
+          <!-- VietQR Verification Box -->
+          <div class="rounded-md border border-light-outline-variant bg-light-surface p-gutter-md flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Đối soát VietQR</span>
+              <span class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">DH001234 BAN05</span>
+            </div>
+            <div class="flex items-center justify-between font-body text-body-md text-light-on-surface-variant">
+              <span data-design-text-token="body-md">Voucher CAFE15 (-15%)</span>
+              <span class="text-success tabular-nums" data-design-text-token="body-md">-12.000đ</span>
+            </div>
+            <div class="flex items-center justify-between pt-1 border-t border-light-outline-variant">
+              <span class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Cần thu</span>
+              <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">68.000đ</span>
+            </div>
+          </div>
+
+          <!-- POS Feedback Toast -->
+          <div id="pos-toast" hidden role="status" class="rounded-md bg-light-tertiary text-light-on-tertiary px-gutter-md py-gutter-sm flex items-center gap-2">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+            <span id="pos-toast-text" class="font-label text-label-md" data-design-text-token="label-md">Đã xác nhận giao dịch.</span>
+          </div>
+
+          <!-- Payment Confirmation Actions -->
+          <div class="flex flex-col gap-gutter-sm">
+            <button id="confirm-vietqr-btn" type="button" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+              <span data-design-text-token="label-lg">Xác nhận đã nhận tiền (VietQR)</span>
+            </button>
+            <button id="confirm-cash-btn" type="button" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary px-6 py-2.5 font-label text-label-md hover:bg-light-surface-container">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">payments</span>
+              <span data-design-text-token="label-md">Thu tiền mặt &amp; Đóng bàn</span>
+            </button>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const posToast = document.getElementById('pos-toast');
+      const posToastText = document.getElementById('pos-toast-text');
+
+      function showPosToast(msg) {
+        posToastText.textContent = msg;
+        posToast.hidden = false;
+      }
+
+      document.getElementById('dismiss-staff-alert').addEventListener('click', () => {
+        document.getElementById('staff-alert-card').hidden = true;
+      });
+
+      document.getElementById('reprint-btn').addEventListener('click', () => {
+        document.getElementById('print-status-text').textContent = 'Đã đẩy lệnh in lại xuống Bếp & Quầy pha chế';
+        showPosToast('Đã gửi lệnh in phiếu bếp #KDS-05.');
+      });
+
+      document.getElementById('confirm-vietqr-btn').addEventListener('click', () => {
+        const badge = document.getElementById('pos-status-badge');
+        badge.className = 'inline-flex items-center justify-center px-2.5 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm shrink-0';
+        badge.innerHTML = '<span data-design-text-token="label-sm">Đã thanh toán VietQR</span>';
+        showPosToast('Đã xác nhận chuyển khoản VietQR 68.000đ & lưu lịch sử giao dịch.');
+      });
+
+      document.getElementById('confirm-cash-btn').addEventListener('click', () => {
+        const badge = document.getElementById('pos-status-badge');
+        badge.className = 'inline-flex items-center justify-center px-2.5 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm shrink-0';
+        badge.innerHTML = '<span data-design-text-token="label-sm">Đã thu tiền mặt</span>';
+        showPosToast('Đã thu tiền mặt 68.000đ và giải phóng Bàn 05.');
+      });
+
+      document.getElementById('reconcile-btn').addEventListener('click', () => {
+        showPosToast('Tổng kết ca hiện tại: 3.480.000đ (VietQR: 2.150.000đ • Tiền mặt: 1.330.000đ).');
+      });
+
+      const filters = document.querySelectorAll('.table-filter');
+      const tiles = document.querySelectorAll('.table-tile');
+      filters.forEach((f) => {
+        f.addEventListener('click', () => {
+          const val = f.dataset.filter;
+          filters.forEach((btn) => {
+            const active = btn === f;
+            btn.setAttribute('aria-pressed', String(active));
+            btn.className = active
+              ? 'table-filter px-4 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md'
+              : 'table-filter px-4 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low';
+          });
+          tiles.forEach((tile) => {
+            tile.hidden = val !== 'all' && tile.dataset.status !== val;
+          });
+        });
+      });
+    })();
+  </script>
+  <script>
+    (function () {
+      const DICT = {
+        'Thu ngân & Bàn (POS)': ['收银与桌台 (POS)', 'Cashier & Tables (POS)'],
+        'Quản lý thực đơn': ['菜单管理', 'Menu Management'],
+        'Báo cáo doanh thu': ['营收报表', 'Revenue Reports'],
+        'Giao dịch & Đối soát': ['交易与对账', 'Transactions & Recon'],
+        'Hội viên & Voucher': ['会员与优惠券', 'Members & Vouchers'],
+        'Phân quyền nhân viên': ['员工权限', 'Staff Permissions'],
+        'Máy in Bếp / Quầy': ['厨房/吧台打印机', 'Kitchen / Bar Printer'],
+        'Sẵn sàng (Tự động)': ['就绪（自动）', 'Ready (Auto)'],
+        'Thu ngân: Lan Anh': ['收银员: Lan Anh', 'Cashier: Lan Anh'],
+        'Ca 1': ['早班', 'Shift 1'],
+        'Thu ngân & Quản lý bàn': ['收银与桌台管理', 'Cashier & Table Management'],
+        'Theo dõi đơn QR tại bàn, tự động in phiếu bếp và xác nhận VietQR': ['跟踪桌台扫码订单、自动打印厨单并确认 VietQR', 'Track table QR orders, auto-print kitchen tickets & verify VietQR'],
+        'Đối soát cuối ngày': ['日终对账', 'End-of-Day Recon'],
+        'Bàn 05 gọi nhân viên: Xin thêm đá / nước lọc': ['05号桌呼叫服务员：加冰块 / 清水', 'Table 05 calls staff: Extra ice / water'],
+        'Gửi từ Zalo Mini App • 09:28': ['来自 Zalo 小程序 • 09:28', 'Sent from Zalo Mini App • 09:28'],
+        'Đã xử lý': ['已处理', 'Resolved'],
+        'Tất cả (8)': ['全部 (8)', 'All (8)'],
+        'Chờ xác nhận VietQR (2)': ['待确认 VietQR (2)', 'Pending VietQR (2)'],
+        'Đang phục vụ (3)': ['服务中 (3)', 'Serving (3)'],
+        'Bàn trống (3)': ['空桌 (3)', 'Available (3)'],
+        'Trống': ['空桌', 'Empty'],
+        'Sẵn sàng': ['就绪', 'Ready'],
+        'Đã in bếp': ['已出厨单', 'Printed'],
+        'Chờ QR': ['待扫码支付', 'QR Pending'],
+        'Khách QR • Nguyễn Minh Anh (VIP)': ['扫码顾客 • Nguyễn Minh Anh (VIP)', 'QR Guest • Nguyễn Minh Anh (VIP)'],
+        'Chờ xác nhận VietQR': ['待确认 VietQR', 'Pending VietQR'],
+        '1x Cà phê sữa đá (M)': ['1x 冰炼乳咖啡 (中杯)', '1x Iced Milk Coffee (M)'],
+        'Vừa đường • Vừa đá': ['标准糖 • 标准冰', 'Regular sugar • Regular ice'],
+        '1x Trà đào cam sả (M)': ['1x 蜜桃香茅橙茶 (中杯)', '1x Peach Lemongrass Tea (M)'],
+        'Ít đường • Vừa đá': ['少糖 • 标准冰', 'Less sugar • Regular ice'],
+        'Phiếu Bếp / Quầy pha chế': ['厨房 / 吧台小票', 'Kitchen / Bar Ticket'],
+        'Tự động in lúc 09:15 (#KDS-05)': ['09:15 自动打印 (#KDS-05)', 'Auto-printed at 09:15 (#KDS-05)'],
+        'In lại': ['重新打印', 'Reprint'],
+        'Đối soát VietQR': ['VietQR 对账', 'VietQR Verification'],
+        'Cần thu': ['应收金额', 'Amount Due'],
+        'Xác nhận đã nhận tiền (VietQR)': ['确认已收款 (VietQR)', 'Confirm Payment (VietQR)'],
+        'Thu tiền mặt & Đóng bàn': ['现金收款并清台', 'Collect Cash & Close Table']
+      };
+      const nodes = [];
+      document.querySelectorAll('h1,h2,h3,p,span,a,button,th,td,label').forEach((el) => {
+        if (el.children.length === 0 && !el.classList.contains('material-symbols-outlined')) {
+          const t = el.textContent.trim();
+          if (DICT[t]) nodes.push({ el, vi: t });
+        }
+      });
+      function setLang(lang) {
+        document.documentElement.lang = lang;
+        localStorage.setItem('cafe_lang', lang);
+        nodes.forEach(({ el, vi }) => {
+          el.textContent = lang === 'vi' ? vi : (lang === 'zh' ? DICT[vi][0] : DICT[vi][1]);
+        });
+        document.querySelectorAll('.lang-btn').forEach((b) => {
+          const active = b.dataset.lang === lang;
+          b.setAttribute('aria-pressed', String(active));
+          b.className = active
+            ? 'lang-btn px-2 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors'
+            : 'lang-btn px-2 py-0.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors';
+        });
+      }
+      document.querySelectorAll('.lang-btn').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+      const saved = localStorage.getItem('cafe_lang');
+      if (saved && saved !== 'vi') setLang(saved);
+    })();
+  </script>
+
+
+</body></html>

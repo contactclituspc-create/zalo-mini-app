@@ -1,0 +1,365 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zalo Mini App — Đặt bàn | Quán Cafe</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3074b904c3dce9ac===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1E6F43',
+        'on-success': '#FFFFFF',
+        'warning': '#A46B0B',
+        'on-warning': '#060606',
+        'light-primary': '#50240A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6B3A1E',
+        'light-on-primary-container': '#EAA581',
+        'light-secondary': '#845400',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB959',
+        'light-on-secondary-container': '#744900',
+        'light-tertiary': '#003639',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004F53',
+        'light-on-tertiary-container': '#82BFC3',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FDF9F4',
+        'light-surface-dim': '#DDD9D5',
+        'light-surface-bright': '#FDF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EE',
+        'light-surface-container': '#F1EDE8',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E6E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#F4DED5',
+        'light-on-surface-variant': '#52443D',
+        'light-outline': '#85746C',
+        'light-outline-variant': '#D7C2B9',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EB',
+        'light-inverse-primary': '#FEB691',
+        'dark-primary': '#FEB691',
+        'dark-on-primary': '#50240A',
+        'dark-primary-container': '#6B3A1E',
+        'dark-on-primary-container': '#EAA581',
+        'dark-secondary': '#FFB959',
+        'dark-on-secondary': '#462B00',
+        'dark-secondary-container': '#9B6400',
+        'dark-on-secondary-container': '#FFF2E7',
+        'dark-tertiary': '#93D1D5',
+        'dark-on-tertiary': '#003739',
+        'dark-tertiary-container': '#004F53',
+        'dark-on-tertiary-container': '#82BFC3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141311',
+        'dark-on-background': '#E6E2DD',
+        'dark-surface': '#141311',
+        'dark-surface-dim': '#141311',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0F0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2B2A27',
+        'dark-surface-container-highest': '#363532',
+        'dark-on-surface': '#E6E2DD',
+        'dark-surface-variant': '#52443D',
+        'dark-on-surface-variant': '#D7C2B9',
+        'dark-outline': '#9F8D85',
+        'dark-outline-variant': '#52443D',
+        'dark-inverse-surface': '#E6E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#875133',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[430px] mx-auto bg-light-surface flex flex-col relative pb-24">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md min-w-0">
+        <a href="../zalo-home/ZaloHome.html" aria-label="Quay lại" class="w-9 h-9 rounded-full bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center text-light-on-surface shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <h1 class="font-headline text-headline-md text-light-on-surface truncate" data-design-text-token="headline-md">Đặt bàn</h1>
+      </div>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <div role="group" aria-label="Ngôn ngữ" class="inline-flex items-center rounded-full bg-light-surface-container-low border border-light-outline-variant p-0.5">
+          <button type="button" data-lang="vi" aria-pressed="true" class="lang-btn px-2 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors">VI</button>
+          <button type="button" data-lang="zh" aria-pressed="false" class="lang-btn px-2 py-0.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors">中文</button>
+          <button type="button" data-lang="en" aria-pressed="false" class="lang-btn px-2 py-0.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors">EN</button>
+        </div>
+
+        <!-- Zalo Capsule -->
+        <div class="inline-flex items-center gap-1 rounded-full bg-light-surface-container-low border border-light-outline-variant px-2.5 py-1 shrink-0" aria-label="Điều khiển Zalo Mini App">
+          <button type="button" aria-label="Tùy chọn" class="p-0.5 text-light-on-surface hover:text-light-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">more_horiz</span>
+          </button>
+          <span class="w-px h-3.5 bg-light-outline-variant" aria-hidden="true"></span>
+          <button type="button" aria-label="Đóng Mini App" class="p-0.5 text-light-on-surface hover:text-light-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col gap-gutter-lg">
+
+      <!-- Cafe Interior Photo -->
+      <div class="w-full h-36 bg-light-surface-container overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLsv7jLO_GRwT0w0t8CBd7htNSeRoqHUTpWCg-Ql9eqjtMTvtGinxpk15HolJXaqKuVQOCXl_-BSYPROFf-3oTg-b8VhRk-TyoCBOlYYCUihoqVJb4dJTnQleqPOTN7oKwrguMzqsPc4lmKHW-59Zs1hpC3oukM8bbfx5jVA9s06aqkuf2Ch1-ezvUpt_PthPYWv3InR95hXp7cVofkcmrrfY0eVlCRRjHckKZvn8jPALPY2dJUA" alt="Không gian Quán Cafe" class="w-full h-full object-cover" data-stitch-original-src="09193723ed312c32===../../images/cafe_interior.jpg">
+      </div>
+
+      <div class="px-gutter-lg flex flex-col gap-gutter-md">
+        <!-- Chọn ngày -->
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Chọn ngày</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">calendar_today</span>
+            <select class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-4 py-2.5 font-body text-body-md text-light-on-surface tabular-nums">
+              <option>19/12/2026</option>
+              <option>20/12/2026</option>
+              <option>21/12/2026</option>
+            </select>
+          </div>
+        </label>
+
+        <!-- Chọn giờ -->
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Chọn giờ</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">schedule</span>
+            <select class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-4 py-2.5 font-body text-body-md text-light-on-surface tabular-nums">
+              <option>17:00</option>
+              <option>18:00</option>
+              <option>19:30</option>
+            </select>
+          </div>
+        </label>
+
+        <!-- Số lượng người -->
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Số lượng người</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">group</span>
+            <select class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-4 py-2.5 font-body text-body-md text-light-on-surface">
+              <option>2 người</option>
+              <option>4 người</option>
+              <option>6 người</option>
+            </select>
+          </div>
+        </label>
+
+        <!-- Interactive Table Floor Plan -->
+        <section aria-label="Sơ đồ chọn bàn" class="flex flex-col gap-gutter-sm pt-1">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Chọn vị trí bàn</span>
+            <span id="selected-table-label" class="font-label text-label-sm text-success" data-design-text-token="label-sm">Đã chọn: Bàn 03</span>
+          </div>
+
+          <div class="rounded-lg bg-light-surface-variant border border-light-outline-variant p-gutter-md grid grid-cols-3 gap-gutter-md">
+            <button type="button" data-table="Bàn 01" class="table-slot rounded-md bg-light-surface-container-lowest border border-light-outline-variant py-3 px-2 flex flex-col items-center gap-1 text-light-on-surface">
+              <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">table_restaurant</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Bàn 01</span>
+            </button>
+            <button type="button" data-table="Bàn 02" class="table-slot rounded-md bg-light-surface-container-lowest border border-light-outline-variant py-3 px-2 flex flex-col items-center gap-1 text-light-on-surface">
+              <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">table_restaurant</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Bàn 02</span>
+            </button>
+            <button type="button" data-table="Bàn 03" class="table-slot relative rounded-md bg-light-surface-container-lowest border-2 border-success py-3 px-2 flex flex-col items-center gap-1 text-light-on-surface">
+              <span class="material-symbols-outlined text-[16px] text-success absolute top-1.5 right-1.5" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+              <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">table_restaurant</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Bàn 03</span>
+            </button>
+            <button type="button" data-table="Bàn 04" class="table-slot rounded-md bg-light-surface-container-lowest border border-light-outline-variant py-3 px-2 flex flex-col items-center gap-1 text-light-on-surface">
+              <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">table_restaurant</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Bàn 04</span>
+            </button>
+            <button type="button" data-table="Bàn 05" class="table-slot rounded-md bg-light-surface-container-lowest border border-light-outline-variant py-3 px-2 flex flex-col items-center gap-1 text-light-on-surface">
+              <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">table_restaurant</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Bàn 05</span>
+            </button>
+            <button type="button" data-table="Bàn 06" class="table-slot rounded-md bg-light-surface-container-lowest border border-light-outline-variant py-3 px-2 flex flex-col items-center gap-1 text-light-on-surface">
+              <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">table_restaurant</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Bàn 06</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Booking Confirmation Toast -->
+        <div id="booking-toast" hidden role="status" class="rounded-md bg-success text-on-success px-gutter-md py-2.5 flex items-center gap-2 font-label text-label-md">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+          <span id="booking-toast-text" data-design-text-token="label-md">Đã đặt Bàn 03 thành công!</span>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Sticky Bottom CTA -->
+    <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] z-30 bg-light-surface border-t border-light-outline-variant px-gutter-lg py-gutter-md">
+      <button id="book-btn" type="button" class="w-full rounded-full bg-light-primary text-light-on-primary py-3.5 font-label text-label-lg shadow-sm hover:bg-light-primary-container transition-colors duration-state-change">
+        <span data-design-text-token="label-lg">Đặt bàn ngay</span>
+      </button>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      let selected = 'Bàn 03';
+      const slots = document.querySelectorAll('.table-slot');
+      slots.forEach((slot) => {
+        slot.addEventListener('click', () => {
+          selected = slot.dataset.table;
+          document.getElementById('selected-table-label').textContent = 'Đã chọn: ' + selected;
+          slots.forEach((s) => {
+            const active = s === slot;
+            s.className = active
+              ? 'table-slot relative rounded-md bg-light-surface-container-lowest border-2 border-success py-3 px-2 flex flex-col items-center gap-1 text-light-on-surface'
+              : 'table-slot rounded-md bg-light-surface-container-lowest border border-light-outline-variant py-3 px-2 flex flex-col items-center gap-1 text-light-on-surface';
+            const existingCheck = s.querySelector('[data-check]');
+            if (existingCheck) existingCheck.remove();
+            if (active) {
+              const icon = document.createElement('span');
+              icon.setAttribute('data-check', '1');
+              icon.className = 'material-symbols-outlined text-[16px] text-success absolute top-1.5 right-1.5';
+              icon.style.fontVariationSettings = "'FILL' 1";
+              icon.textContent = 'check_circle';
+              s.prepend(icon);
+            }
+          });
+        });
+      });
+
+      document.getElementById('book-btn').addEventListener('click', () => {
+        document.getElementById('booking-toast-text').textContent = 'Đã đặt ' + selected + ' thành công!';
+        document.getElementById('booking-toast').hidden = false;
+      });
+
+      const DICT = {
+        'Đặt bàn': ['订座', 'Table Booking'],
+        'Chọn ngày': ['选择日期', 'Select Date'],
+        'Chọn giờ': ['选择时间', 'Select Time'],
+        'Số lượng người': ['用餐人数', 'Party Size'],
+        '2 người': ['2 位', '2 Guests'],
+        '4 người': ['4 位', '4 Guests'],
+        '6 người': ['6 位', '6 Guests'],
+        'Chọn vị trí bàn': ['选择桌位', 'Select Table'],
+        'Đã chọn: Bàn 03': ['已选：03号桌', 'Selected: Table 03'],
+        'Bàn 01': ['01号桌', 'Table 01'],
+        'Bàn 02': ['02号桌', 'Table 02'],
+        'Bàn 03': ['03号桌', 'Table 03'],
+        'Bàn 04': ['04号桌', 'Table 04'],
+        'Bàn 05': ['05号桌', 'Table 05'],
+        'Bàn 06': ['06号桌', 'Table 06'],
+        'Đặt bàn ngay': ['立即订座', 'Reserve Now']
+      };
+      const nodes = [];
+      document.querySelectorAll('h1,span,option').forEach((el) => {
+        if (el.children.length === 0 && !el.classList.contains('material-symbols-outlined')) {
+          const t = el.textContent.trim();
+          if (DICT[t]) nodes.push({ el, vi: t });
+        }
+      });
+      function setLang(lang) {
+        document.documentElement.lang = lang;
+        localStorage.setItem('cafe_lang', lang);
+        nodes.forEach(({ el, vi }) => {
+          el.textContent = lang === 'vi' ? vi : (lang === 'zh' ? DICT[vi][0] : DICT[vi][1]);
+        });
+        document.querySelectorAll('.lang-btn').forEach((b) => {
+          const active = b.dataset.lang === lang;
+          b.setAttribute('aria-pressed', String(active));
+          b.className = active
+            ? 'lang-btn px-2 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors'
+            : 'lang-btn px-2 py-0.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors';
+        });
+      }
+      document.querySelectorAll('.lang-btn').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+      const saved = localStorage.getItem('cafe_lang');
+      if (saved && saved !== 'vi') setLang(saved);
+    })();
+  </script>
+
+
+</body></html>

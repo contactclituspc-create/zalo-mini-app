@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --color-success: #1E6F43;
+  --color-on-success: #FFFFFF;
+  --color-warning: #A46B0B;
+  --color-on-warning: #060606;
+  --color-light-primary: #50240A;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #6B3A1E;
+  --color-light-on-primary-container: #EAA581;
+  --color-light-secondary: #845400;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFB959;
+  --color-light-on-secondary-container: #744900;
+  --color-light-tertiary: #003639;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #004F53;
+  --color-light-on-tertiary-container: #82BFC3;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FDF9F4;
+  --color-light-on-background: #1C1C19;
+  --color-light-surface: #FDF9F4;
+  --color-light-surface-dim: #DDD9D5;
+  --color-light-surface-bright: #FDF9F4;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F7F3EE;
+  --color-light-surface-container: #F1EDE8;
+  --color-light-surface-container-high: #EBE8E3;
+  --color-light-surface-container-highest: #E6E2DD;
+  --color-light-on-surface: #1C1C19;
+  --color-light-surface-variant: #F4DED5;
+  --color-light-on-surface-variant: #52443D;
+  --color-light-outline: #85746C;
+  --color-light-outline-variant: #D7C2B9;
+  --color-light-inverse-surface: #31302D;
+  --color-light-inverse-on-surface: #F4F0EB;
+  --color-light-inverse-primary: #FEB691;
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-title: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Be Vietnam Pro", sans-serif;
+  --font-label: "Be Vietnam Pro", sans-serif;
+  --font-mono: "Fragment Mono", monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    scroll-behavior: smooth;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #50240A;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

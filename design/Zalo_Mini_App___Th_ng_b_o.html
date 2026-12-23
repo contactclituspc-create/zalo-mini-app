@@ -1,0 +1,304 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zalo Mini App — Thông báo | Quán Cafe</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3074b904c3dce9ac===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1E6F43',
+        'on-success': '#FFFFFF',
+        'warning': '#A46B0B',
+        'on-warning': '#060606',
+        'light-primary': '#50240A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6B3A1E',
+        'light-on-primary-container': '#EAA581',
+        'light-secondary': '#845400',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB959',
+        'light-on-secondary-container': '#744900',
+        'light-tertiary': '#003639',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004F53',
+        'light-on-tertiary-container': '#82BFC3',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FDF9F4',
+        'light-surface-dim': '#DDD9D5',
+        'light-surface-bright': '#FDF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EE',
+        'light-surface-container': '#F1EDE8',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E6E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#F4DED5',
+        'light-on-surface-variant': '#52443D',
+        'light-outline': '#85746C',
+        'light-outline-variant': '#D7C2B9',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EB',
+        'light-inverse-primary': '#FEB691',
+        'dark-primary': '#FEB691',
+        'dark-on-primary': '#50240A',
+        'dark-primary-container': '#6B3A1E',
+        'dark-on-primary-container': '#EAA581',
+        'dark-secondary': '#FFB959',
+        'dark-on-secondary': '#462B00',
+        'dark-secondary-container': '#9B6400',
+        'dark-on-secondary-container': '#FFF2E7',
+        'dark-tertiary': '#93D1D5',
+        'dark-on-tertiary': '#003739',
+        'dark-tertiary-container': '#004F53',
+        'dark-on-tertiary-container': '#82BFC3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141311',
+        'dark-on-background': '#E6E2DD',
+        'dark-surface': '#141311',
+        'dark-surface-dim': '#141311',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0F0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2B2A27',
+        'dark-surface-container-highest': '#363532',
+        'dark-on-surface': '#E6E2DD',
+        'dark-surface-variant': '#52443D',
+        'dark-on-surface-variant': '#D7C2B9',
+        'dark-outline': '#9F8D85',
+        'dark-outline-variant': '#52443D',
+        'dark-inverse-surface': '#E6E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#875133',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[430px] mx-auto bg-light-surface flex flex-col relative pb-24">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md min-w-0">
+        <button type="button" aria-label="Quay lại" class="w-9 h-9 rounded-full bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center text-light-on-surface shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </button>
+        <h1 class="font-headline text-headline-md text-light-on-surface truncate" data-design-text-token="headline-md">Thông báo</h1>
+      </div>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <div role="group" aria-label="Ngôn ngữ" class="inline-flex items-center rounded-full bg-light-surface-container-low border border-light-outline-variant p-0.5">
+          <button type="button" data-lang="vi" aria-pressed="true" class="lang-btn px-2 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors">VI</button>
+          <button type="button" data-lang="zh" aria-pressed="false" class="lang-btn px-2 py-0.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors">中文</button>
+          <button type="button" data-lang="en" aria-pressed="false" class="lang-btn px-2 py-0.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors">EN</button>
+        </div>
+
+        <!-- Zalo Capsule -->
+        <div class="inline-flex items-center gap-1 rounded-full bg-light-surface-container-low border border-light-outline-variant px-2.5 py-1 shrink-0" aria-label="Điều khiển Zalo Mini App">
+          <button type="button" aria-label="Tùy chọn" class="p-0.5 text-light-on-surface hover:text-light-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">more_horiz</span>
+          </button>
+          <span class="w-px h-3.5 bg-light-outline-variant" aria-hidden="true"></span>
+          <button type="button" aria-label="Đóng Mini App" class="p-0.5 text-light-on-surface hover:text-light-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-gutter-lg pt-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Notification List -->
+      <section aria-label="Danh sách thông báo" class="flex flex-col gap-gutter-md">
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm flex items-start gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAS8HxJ5_1TUM3emul1El6BWBsMJykZdnIrPv69UyaWspiPwi2m-mWBeiukEgaM9uPOJOLibPzxnVYkkWqfj4ID3MZdv-1-lY0KFAt1T0-0POmt_9Irq9wZEbu6eo-e9aF9_L2xB7opI0rEI0CxetnHQpv-p97j9c6eu_XXZjBy-rTx0J-wB2Ul5hQMk1X6wpqbVye7tJxsad7KXGZH9u4mcnRZiqpKz0XUA79D9TMipSho3Vwjj893nw" alt="Khuyến mãi đặc biệt" class="w-16 h-16 rounded-sm object-cover shrink-0 bg-light-surface-container" data-stitch-original-src="5a4782ffc6b42819===../../images/tra_xanh_matcha.jpg">
+          <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <div class="flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">celebration</span>
+              <h2 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Khuyến mãi đặc biệt!</h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Giảm ngay 15% cho mọi đơn hàng từ 19/12 - 21/12/2026</p>
+            <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">2 giờ trước</span>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm flex items-start gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCiuSJ5_NtEuawcccdRtmt6jDTQ36c2lLqPRIAZfw3d-cN3VlcbubmAstMlFc0B9TEswEA6sRXgYsT7NpdsapWef7Ze-sQp4U-4Giisd3sHfQLIlYuykdBWm6VTQQpdlyvbL_d1G1xJ7ybhv-2JAIEejqf3TEAd8DwFIqVnFhsV4379xJff11YEYjBCg0k5vfsw2AINOt3Ei6ucROdUvByPmenTvL1f4h5LoxSc-ybxp5wNlr5oyu0K" alt="Trà đào cam sả" class="w-16 h-16 rounded-sm object-cover shrink-0 bg-light-surface-container" data-stitch-original-src="fb4c5c48dad7e54d===../../images/tra_dao_cam_sa.jpg">
+          <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <div class="flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">local_cafe</span>
+              <h2 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Thêm món mới!</h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Trà đào cam sả thơm ngon tuyệt hảo.</p>
+            <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">1 ngày trước</span>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm flex items-start gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAKDiev0o2Gvol7xyhiVA3NAbyZdtqpcZFnSwSIIlMSMLhYAk-YTfhJnySdmp0_MStv2wIoZWQtwecL6NG6OkqO3tkhntEVGMWqgqhFI254Z_3McT7FwjWyCnCxa2TwIy5nzRJwjABvSlSuRwmUr0s8IEMdFiKsW0GjR9wtAQWP-dXuC7qlVIR-MuCiqGg9fAsrVHZkR5bVFHK80NzpwSsVyXNDU5XlSGogmkCjAb4UqZdu39NE" alt="Tích điểm hôm nay" class="w-16 h-16 rounded-sm object-cover shrink-0 bg-light-surface-container" data-stitch-original-src="186e2d1abcca3fbf===../../images/ca_phe_sua_da.jpg">
+          <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <div class="flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">card_giftcard</span>
+              <h2 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Tích điểm ngay hôm nay</h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Để nhận nhiều ưu đãi hấp dẫn hơn!</p>
+            <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">2 ngày trước</span>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Bottom Promo Banner -->
+      <section aria-label="Thông điệp thương hiệu" class="relative rounded-xl overflow-hidden shadow-sm border border-light-outline-variant min-h-[112px] flex items-center">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAxY-npD0lQ7KwPmf_UXUY_q7f3fqdWhQ_AFtlke_HOWEnHlk2HeIhQBZT8roVPnXGB-wMR1UN6R2iiAf_lOeoy4aB2-Rvp9MNBuKel9HGjUFHHSvrXlx8DcyH9J0OD3gonNToyoS_6DdkT6_eHGBwvP1tO0F3ehalj7nJzLhLGPf03D-h2tVmzmBQRsq95svFKkoLj94ZhFp9i4xRibF115djTdUQGgAZZHlFmKUCeFV-0SIgmJzmK6Zot" alt="Cà phê ngon Cuộc sống vui hơn" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="f407c5b87b4d2bec===../../images/hero_coffee_banner.jpg">
+        <div class="absolute inset-0 bg-gradient-to-r from-light-on-surface/90 via-light-on-surface/65 to-transparent"></div>
+        <div class="relative z-10 p-gutter-lg max-w-[65%]">
+          <p class="font-headline text-headline-md text-light-on-primary leading-snug text-balance" data-design-text-token="headline-md">Cà phê ngon Cuộc sống vui hơn</p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Zalo Mini App Bottom Nav -->
+    <nav aria-label="Điều hướng chính" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-xl py-2 grid grid-cols-3 items-center">
+      <a href="../zalo-home/ZaloHome.html" class="flex flex-col items-center gap-0.5 text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Trang chủ</span>
+      </a>
+      <a href="../zalo-orders/ZaloOrders.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">receipt_long</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Đơn hàng</span>
+      </a>
+      <a href="../zalo-loyalty/ZaloLoyalty.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Tài khoản</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const DICT = {
+        'Thông báo': ['通知中心', 'Notifications'],
+        'Khuyến mãi đặc biệt!': ['特别优惠！', 'Special Promotion!'],
+        'Giảm ngay 15% cho mọi đơn hàng từ 19/12 - 21/12/2026': ['19/12 - 21/12/2026 全场订单立减 15%', '15% off all orders from Dec 19 - Dec 21, 2026'],
+        '2 giờ trước': ['2 小时前', '2 hours ago'],
+        'Thêm món mới!': ['新品上市！', 'New Arrival!'],
+        'Trà đào cam sả thơm ngon tuyệt hảo.': ['香桃香茅橙茶清甜爽口。', 'Refreshing Peach Orange Lemongrass Tea.'],
+        '1 ngày trước': ['1 天前', '1 day ago'],
+        'Tích điểm ngay hôm nay': ['今日立即积分', 'Earn Points Today'],
+        'Để nhận nhiều ưu đãi hấp dẫn hơn!': ['解锁更多会员专属礼遇！', 'Unlock more exclusive member rewards!'],
+        '2 ngày trước': ['2 天前', '2 days ago'],
+        'Cà phê ngon Cuộc sống vui hơn': ['好咖啡，让生活更美好', 'Great Coffee, Happier Life'],
+        'Trang chủ': ['首页', 'Home'],
+        'Đơn hàng': ['订单', 'Orders'],
+        'Tài khoản': ['账户', 'Account']
+      };
+      const nodes = [];
+      document.querySelectorAll('h1,h2,p,span').forEach((el) => {
+        if (el.children.length === 0 && !el.classList.contains('material-symbols-outlined')) {
+          const t = el.textContent.trim();
+          if (DICT[t]) nodes.push({ el, vi: t });
+        }
+      });
+      function setLang(lang) {
+        document.documentElement.lang = lang;
+        localStorage.setItem('cafe_lang', lang);
+        nodes.forEach(({ el, vi }) => {
+          el.textContent = lang === 'vi' ? vi : (lang === 'zh' ? DICT[vi][0] : DICT[vi][1]);
+        });
+        document.querySelectorAll('.lang-btn').forEach((b) => {
+          const active = b.dataset.lang === lang;
+          b.setAttribute('aria-pressed', String(active));
+          b.className = active
+            ? 'lang-btn px-2 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors'
+            : 'lang-btn px-2 py-0.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors';
+        });
+      }
+      document.querySelectorAll('.lang-btn').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+      const saved = localStorage.getItem('cafe_lang');
+      if (saved && saved !== 'vi') setLang(saved);
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,403 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Admin — ZNS &amp; Voucher Giờ vàng | Quán Cafe</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3074b904c3dce9ac===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1E6F43',
+        'on-success': '#FFFFFF',
+        'warning': '#A46B0B',
+        'on-warning': '#060606',
+        'light-primary': '#50240A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6B3A1E',
+        'light-on-primary-container': '#EAA581',
+        'light-secondary': '#845400',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB959',
+        'light-on-secondary-container': '#744900',
+        'light-tertiary': '#003639',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004F53',
+        'light-on-tertiary-container': '#82BFC3',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FDF9F4',
+        'light-surface-dim': '#DDD9D5',
+        'light-surface-bright': '#FDF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EE',
+        'light-surface-container': '#F1EDE8',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E6E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#F4DED5',
+        'light-on-surface-variant': '#52443D',
+        'light-outline': '#85746C',
+        'light-outline-variant': '#D7C2B9',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EB',
+        'light-inverse-primary': '#FEB691',
+        'dark-primary': '#FEB691',
+        'dark-on-primary': '#50240A',
+        'dark-primary-container': '#6B3A1E',
+        'dark-on-primary-container': '#EAA581',
+        'dark-secondary': '#FFB959',
+        'dark-on-secondary': '#462B00',
+        'dark-secondary-container': '#9B6400',
+        'dark-on-secondary-container': '#FFF2E7',
+        'dark-tertiary': '#93D1D5',
+        'dark-on-tertiary': '#003739',
+        'dark-tertiary-container': '#004F53',
+        'dark-on-tertiary-container': '#82BFC3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141311',
+        'dark-on-background': '#E6E2DD',
+        'dark-surface': '#141311',
+        'dark-surface-dim': '#141311',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0F0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2B2A27',
+        'dark-surface-container-highest': '#363532',
+        'dark-on-surface': '#E6E2DD',
+        'dark-surface-variant': '#52443D',
+        'dark-on-surface-variant': '#D7C2B9',
+        'dark-outline': '#9F8D85',
+        'dark-outline-variant': '#52443D',
+        'dark-inverse-surface': '#E6E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#875133',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface">
+
+    <!-- Persistent Left Sidebar -->
+    <aside class="w-64 shrink-0 min-h-screen bg-light-surface-container-lowest border-r border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-md px-gutter-sm">
+          <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_cafe</span>
+          </div>
+          <div class="min-w-0">
+            <p class="font-headline text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Quán Cafe</p>
+            <p class="font-body text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">POS &amp; Quản trị</p>
+          </div>
+        </div>
+
+        <nav aria-label="Menu quản lý" class="flex flex-col gap-1">
+          <a href="../pos-cashier/PosCashier.html" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">point_of_sale</span>
+            <span data-design-text-token="label-md">Thu ngân &amp; Bàn (POS)</span>
+          </a>
+          <a href="../admin-menu/AdminMenu.html" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">restaurant_menu</span>
+            <span data-design-text-token="label-md">Quản lý thực đơn</span>
+          </a>
+          <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bar_chart</span>
+            <span data-design-text-token="label-md">Báo cáo doanh thu</span>
+          </a>
+          <a href="../admin-reconciliation/AdminReconciliation.html" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+            <span data-design-text-token="label-md">Giao dịch &amp; Đối soát</span>
+          </a>
+          <a href="../admin-members/AdminMembers.html" aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">loyalty</span>
+            <span data-design-text-token="label-md">Hội viên &amp; Voucher</span>
+          </a>
+          <a href="../admin-staff-attendance/AdminStaffAttendance.html" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">admin_panel_settings</span>
+            <span data-design-text-token="label-md">Phân quyền nhân viên</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+        <div class="rounded-md bg-light-surface-container-low p-gutter-md flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-success shrink-0" aria-hidden="true"></span>
+          <div class="min-w-0">
+            <p class="font-label text-label-sm text-light-on-surface truncate" data-design-text-token="label-sm">Zalo OA / ZNS</p>
+            <p class="font-body text-label-sm text-success truncate" data-design-text-token="label-sm">Đang kết nối tự động</p>
+          </div>
+        </div>
+        <div class="px-gutter-sm flex items-center justify-between">
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Admin: Minh Quân</span>
+          <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">Quản lý</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Top Header -->
+      <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Zalo OA (ZNS) &amp; Voucher Khung giờ vàng</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Tự động gửi tin ZNS xác nhận đơn, biến động điểm tích luỹ và thiết lập khuyến mãi linh hoạt</p>
+        </div>
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <div role="group" aria-label="Ngôn ngữ" class="inline-flex items-center rounded-full bg-light-surface-container-low border border-light-outline-variant p-0.5 shrink-0">
+            <button type="button" data-lang="vi" aria-pressed="true" class="lang-btn px-2 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors">VI</button>
+            <button type="button" data-lang="zh" aria-pressed="false" class="lang-btn px-2 py-0.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors">中文</button>
+            <button type="button" data-lang="en" aria-pressed="false" class="lang-btn px-2 py-0.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors">EN</button>
+          </div>
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-success text-on-success px-4 py-1.5 font-label text-label-sm shrink-0">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">send</span>
+            <span data-design-text-token="label-sm">ZNS Tự động đang bật</span>
+          </span>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left: Flexible Voucher Rules (6 cols) -->
+        <section aria-label="Thiết lập Voucher theo giờ vàng ngày lễ sản phẩm" class="lg:col-span-6 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">schedule</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Voucher Giờ vàng, Ngày lễ &amp; Sản phẩm</h2>
+          </div>
+
+          <form id="promo-form" class="flex flex-col gap-gutter-md border-b border-light-outline-variant pb-gutter-lg">
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Điều kiện áp dụng</span>
+                <select id="rule-type" class="rounded-md border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-md text-light-on-surface">
+                  <option>Khung giờ vàng (14:00 - 17:00)</option>
+                  <option>Ngày lễ (24/12 - 01/01)</option>
+                  <option>Sản phẩm: Trà đào cam sả</option>
+                </select>
+              </label>
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Mã &amp; Mức giảm</span>
+                <input id="rule-code" type="text" value="HAPPY14H (-20%)" class="rounded-md border border-light-outline-variant bg-light-surface px-3 py-2 font-mono text-mono-md text-light-on-surface">
+              </label>
+            </div>
+            <button type="submit" class="w-full rounded-full bg-light-primary text-light-on-primary py-3 font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Kích hoạt chương trình Voucher</span>
+            </button>
+            <div id="promo-toast" hidden role="status" class="rounded-md bg-success text-on-success px-gutter-md py-2 flex items-center gap-2 font-label text-label-sm">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check_circle</span>
+              <span id="promo-toast-text" data-design-text-token="label-sm">Đã kích hoạt Voucher khung giờ vàng!</span>
+            </div>
+          </form>
+
+          <!-- Active Rules -->
+          <div id="promo-list" class="flex flex-col gap-gutter-sm">
+            <article class="rounded-md bg-light-surface border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+              <div>
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Giờ vàng buổi chiều • HAPPY14H</p>
+                <p class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">14:00 – 17:00 hằng ngày • Giảm 20% toàn menu</p>
+              </div>
+              <span class="inline-flex px-2.5 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">Đang chạy</span>
+            </article>
+
+            <article class="rounded-md bg-light-surface border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+              <div>
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Ưu đãi món mới • TRA25</p>
+                <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Áp dụng riêng cho Trà đào cam sả • Giảm 10.000đ</p>
+              </div>
+              <span class="inline-flex px-2.5 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">Đang chạy</span>
+            </article>
+          </div>
+        </section>
+
+        <!-- Right: Zalo OA ZNS Automated Notifications (6 cols) -->
+        <section aria-label="Thông báo tự động Zalo OA ZNS" class="lg:col-span-6 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">notifications_active</span>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Nhật ký gửi Zalo OA (ZNS)</h2>
+            </div>
+            <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">Hôm nay: 134 tin</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-1">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">ZNS Xác nhận đơn #DH001234</span>
+                <span class="inline-flex px-2 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm" data-design-text-token="label-sm">Đã gửi</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Khách hàng Nguyễn Minh Anh • Thanh toán MoMo 85.000đ thành công.</p>
+              <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">16:30 • Độ trễ 0,8s</span>
+            </article>
+
+            <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-1">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">ZNS Biến động điểm tích luỹ</span>
+                <span class="inline-flex px-2 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm" data-design-text-token="label-sm">Đã gửi</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Trần Bảo Ngọc (+15 điểm) • Tổng điểm hiện có: 335 điểm (Hạng Thân thiết).</p>
+              <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">16:15 • Tự động theo giá trị đơn</span>
+            </article>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      document.getElementById('promo-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const type = document.getElementById('rule-type').value;
+        const code = document.getElementById('rule-code').value.trim();
+        if (!code) return;
+        const card = document.createElement('article');
+        card.className = 'rounded-md bg-light-surface border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md';
+        card.innerHTML =
+          '<div>' +
+          '  <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">' + code + '</p>' +
+          '  <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">' + type + '</p>' +
+          '</div>' +
+          '<span class="inline-flex px-2.5 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">Đang chạy</span>';
+        document.getElementById('promo-list').prepend(card);
+        document.getElementById('promo-toast-text').textContent = 'Đã kích hoạt ' + code + '!';
+        document.getElementById('promo-toast').hidden = false;
+      });
+    })();
+  </script>
+  <script>
+    (function () {
+      const DICT = {
+        'Thu ngân & Bàn (POS)': ['收银与桌台 (POS)', 'Cashier & Tables (POS)'],
+        'Quản lý thực đơn': ['菜单管理', 'Menu Management'],
+        'Báo cáo doanh thu': ['营收报表', 'Revenue Reports'],
+        'Giao dịch & Đối soát': ['交易与对账', 'Transactions & Recon'],
+        'Hội viên & Voucher': ['会员与优惠券', 'Members & Vouchers'],
+        'Phân quyền nhân viên': ['员工权限', 'Staff Permissions'],
+        'Zalo OA (ZNS) & Voucher Khung giờ vàng': ['Zalo OA (ZNS) 与黄金时段优惠券', 'Zalo OA (ZNS) & Happy Hour Vouchers'],
+        'Tự động gửi tin ZNS xác nhận đơn, biến động điểm tích luỹ và thiết lập khuyến mãi linh hoạt': ['自动发送订单确认与积分变动 ZNS 通知并灵活设置促销', 'Auto-send ZNS order & points alerts and configure flexible promos'],
+        'ZNS Tự động đang bật': ['ZNS 自动通知已开启', 'Auto ZNS Active'],
+        'Voucher Giờ vàng, Ngày lễ & Sản phẩm': ['黄金时段、节假日与单品优惠券', 'Happy Hour, Holiday & Item Vouchers'],
+        'Điều kiện áp dụng': ['适用条件', 'Rule Condition'],
+        'Mã & Mức giảm': ['代码与折扣', 'Code & Discount'],
+        'Kích hoạt chương trình Voucher': ['启用优惠券活动', 'Activate Voucher Campaign'],
+        'Giờ vàng buổi chiều • HAPPY14H': ['下午黄金时段 • HAPPY14H', 'Afternoon Happy Hour • HAPPY14H'],
+        '14:00 – 17:00 hằng ngày • Giảm 20% toàn menu': ['每日 14:00 – 17:00 • 全场 8 折', 'Daily 14:00 – 17:00 • 20% off all items'],
+        'Ưu đãi món mới • TRA25': ['新品特惠 • TRA25', 'New Item Promo • TRA25'],
+        'Áp dụng riêng cho Trà đào cam sả • Giảm 10.000đ': ['仅限蜜桃香茅橙茶 • 立减 10.000đ', 'Peach Lemongrass Tea only • 10.000đ off'],
+        'Đang chạy': ['进行中', 'Active'],
+        'Nhật ký gửi Zalo OA (ZNS)': ['Zalo OA (ZNS) 发送日志', 'Zalo OA (ZNS) Delivery Log'],
+        'Hôm nay: 134 tin': ['今日：134 条', 'Today: 134 msgs'],
+        'ZNS Xác nhận đơn #DH001234': ['ZNS 订单确认 #DH001234', 'ZNS Order Confirmed #DH001234'],
+        'ZNS Biến động điểm tích luỹ': ['ZNS 积分变动通知', 'ZNS Points Balance Update'],
+        'Đã gửi': ['已发送', 'Sent'],
+        'Khách hàng Nguyễn Minh Anh • Thanh toán MoMo 85.000đ thành công.': ['顾客 Nguyễn Minh Anh • MoMo 支付 85.000đ 成功。', 'Customer Nguyễn Minh Anh • MoMo 85.000đ paid.'],
+        '16:30 • Độ trễ 0,8s': ['16:30 • 延迟 0.8s', '16:30 • Latency 0.8s'],
+        'Trần Bảo Ngọc (+15 điểm) • Tổng điểm hiện có: 335 điểm (Hạng Thân thiết).': ['Trần Bảo Ngọc (+15 积分) • 当前总积分：335 分（忠实会员）。', 'Trần Bảo Ngọc (+15 pts) • Total: 335 pts (Loyal Tier).'],
+        '16:15 • Tự động theo giá trị đơn': ['16:15 • 按订单金额自动计算', '16:15 • Auto-calculated by order']
+      };
+      const nodes = [];
+      document.querySelectorAll('h1,h2,h3,p,span,a,button,th,td,label').forEach((el) => {
+        if (el.children.length === 0 && !el.classList.contains('material-symbols-outlined')) {
+          const t = el.textContent.trim();
+          if (DICT[t]) nodes.push({ el, vi: t });
+        }
+      });
+      function setLang(lang) {
+        document.documentElement.lang = lang;
+        localStorage.setItem('cafe_lang', lang);
+        nodes.forEach(({ el, vi }) => {
+          el.textContent = lang === 'vi' ? vi : (lang === 'zh' ? DICT[vi][0] : DICT[vi][1]);
+        });
+        document.querySelectorAll('.lang-btn').forEach((b) => {
+          const active = b.dataset.lang === lang;
+          b.setAttribute('aria-pressed', String(active));
+          b.className = active
+            ? 'lang-btn px-2 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors'
+            : 'lang-btn px-2 py-0.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors';
+        });
+      }
+      document.querySelectorAll('.lang-btn').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+      const saved = localStorage.getItem('cafe_lang');
+      if (saved && saved !== 'vi') setLang(saved);
+    })();
+  </script>
+
+
+</body></html>

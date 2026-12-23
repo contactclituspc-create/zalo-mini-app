@@ -1,0 +1,399 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zalo Mini App — Chi tiết món | Quán Cafe</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3074b904c3dce9ac===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1E6F43',
+        'on-success': '#FFFFFF',
+        'warning': '#A46B0B',
+        'on-warning': '#060606',
+        'light-primary': '#50240A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6B3A1E',
+        'light-on-primary-container': '#EAA581',
+        'light-secondary': '#845400',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB959',
+        'light-on-secondary-container': '#744900',
+        'light-tertiary': '#003639',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004F53',
+        'light-on-tertiary-container': '#82BFC3',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FDF9F4',
+        'light-surface-dim': '#DDD9D5',
+        'light-surface-bright': '#FDF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EE',
+        'light-surface-container': '#F1EDE8',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E6E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#F4DED5',
+        'light-on-surface-variant': '#52443D',
+        'light-outline': '#85746C',
+        'light-outline-variant': '#D7C2B9',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EB',
+        'light-inverse-primary': '#FEB691',
+        'dark-primary': '#FEB691',
+        'dark-on-primary': '#50240A',
+        'dark-primary-container': '#6B3A1E',
+        'dark-on-primary-container': '#EAA581',
+        'dark-secondary': '#FFB959',
+        'dark-on-secondary': '#462B00',
+        'dark-secondary-container': '#9B6400',
+        'dark-on-secondary-container': '#FFF2E7',
+        'dark-tertiary': '#93D1D5',
+        'dark-on-tertiary': '#003739',
+        'dark-tertiary-container': '#004F53',
+        'dark-on-tertiary-container': '#82BFC3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141311',
+        'dark-on-background': '#E6E2DD',
+        'dark-surface': '#141311',
+        'dark-surface-dim': '#141311',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0F0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2B2A27',
+        'dark-surface-container-highest': '#363532',
+        'dark-on-surface': '#E6E2DD',
+        'dark-surface-variant': '#52443D',
+        'dark-on-surface-variant': '#D7C2B9',
+        'dark-outline': '#9F8D85',
+        'dark-outline-variant': '#52443D',
+        'dark-inverse-surface': '#E6E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#875133',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[430px] mx-auto bg-light-surface flex flex-col relative pb-24">
+
+    <!-- Full-Bleed Top Image with Floating Back & Zalo Capsule -->
+    <div class="relative h-64 w-full bg-light-surface-container shrink-0">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrAKDiev0o2Gvol7xyhiVA3NAbyZdtqpcZFnSwSIIlMSMLhYAk-YTfhJnySdmp0_MStv2wIoZWQtwecL6NG6OkqO3tkhntEVGMWqgqhFI254Z_3McT7FwjWyCnCxa2TwIy5nzRJwjABvSlSuRwmUr0s8IEMdFiKsW0GjR9wtAQWP-dXuC7qlVIR-MuCiqGg9fAsrVHZkR5bVFHK80NzpwSsVyXNDU5XlSGogmkCjAb4UqZdu39NE" alt="Cà phê sữa đá" class="w-full h-full object-cover" data-stitch-original-src="186e2d1abcca3fbf===../../images/ca_phe_sua_da.jpg">
+      <div class="absolute inset-x-0 top-0 p-gutter-lg flex items-center justify-between">
+        <a href="../zalo-qr-order/ZaloQrOrder.html" aria-label="Quay lại" class="w-9 h-9 rounded-full bg-light-on-surface/55 text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </a>
+
+        <div class="flex items-center gap-1.5">
+          <div role="group" aria-label="Ngôn ngữ" class="inline-flex items-center rounded-full bg-light-on-surface/55 text-light-on-primary p-0.5">
+            <button type="button" data-lang="vi" aria-pressed="true" class="lang-btn px-2 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors">VI</button>
+            <button type="button" data-lang="zh" aria-pressed="false" class="lang-btn px-2 py-0.5 rounded-full text-light-on-primary/90 hover:text-light-on-primary font-label text-label-sm transition-colors">中文</button>
+            <button type="button" data-lang="en" aria-pressed="false" class="lang-btn px-2 py-0.5 rounded-full text-light-on-primary/90 hover:text-light-on-primary font-label text-label-sm transition-colors">EN</button>
+          </div>
+
+          <div class="inline-flex items-center gap-1 rounded-full bg-light-on-surface/55 text-light-on-primary px-2.5 py-1" aria-label="Điều khiển Zalo Mini App">
+            <button type="button" aria-label="Tùy chọn" class="p-0.5 hover:opacity-80">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">more_horiz</span>
+            </button>
+            <span class="w-px h-3.5 bg-light-on-primary/40" aria-hidden="true"></span>
+            <button type="button" aria-label="Đóng Mini App" class="p-0.5 hover:opacity-80">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Detail Content Sheet -->
+    <main class="flex-1 -mt-5 relative z-10 rounded-t-xl bg-light-surface px-gutter-lg pt-gutter-xl flex flex-col gap-gutter-lg">
+
+      <!-- Title & Price -->
+      <section class="flex flex-col gap-1">
+        <h1 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Cà phê sữa đá</h1>
+        <p id="item-unit-price" class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">35.000đ</p>
+      </section>
+
+      <!-- Chọn size -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Chọn size</h2>
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <button type="button" data-size="S" data-price="30000" class="size-opt rounded-md bg-light-surface-container-low border border-light-outline-variant py-2.5 px-2 flex flex-col items-center gap-0.5 text-light-on-surface transition-colors duration-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">S</span>
+            <span class="font-body text-label-sm tabular-nums" data-design-text-token="label-sm">30.000đ</span>
+          </button>
+          <button type="button" data-size="M" data-price="35000" class="size-opt rounded-md bg-light-primary text-light-on-primary py-2.5 px-2 flex flex-col items-center gap-0.5 transition-colors duration-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">M</span>
+            <span class="font-body text-label-sm tabular-nums" data-design-text-token="label-sm">35.000đ</span>
+          </button>
+          <button type="button" data-size="L" data-price="40000" class="size-opt rounded-md bg-light-surface-container-low border border-light-outline-variant py-2.5 px-2 flex flex-col items-center gap-0.5 text-light-on-surface transition-colors duration-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">L</span>
+            <span class="font-body text-label-sm tabular-nums" data-design-text-token="label-sm">40.000đ</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Chọn đường -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Chọn đường</h2>
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <button type="button" class="sugar-opt rounded-full bg-light-surface-container-low border border-light-outline-variant py-2 px-2 font-label text-label-sm text-light-on-surface">
+            <span data-design-text-token="label-sm">Ít đường</span>
+          </button>
+          <button type="button" class="sugar-opt rounded-full bg-light-primary text-light-on-primary py-2 px-2 font-label text-label-sm">
+            <span data-design-text-token="label-sm">Vừa đường</span>
+          </button>
+          <button type="button" class="sugar-opt rounded-full bg-light-surface-container-low border border-light-outline-variant py-2 px-2 font-label text-label-sm text-light-on-surface">
+            <span data-design-text-token="label-sm">Nhiều đường</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Chọn đá -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Chọn đá</h2>
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <button type="button" class="ice-opt rounded-full bg-light-surface-container-low border border-light-outline-variant py-2 px-2 font-label text-label-sm text-light-on-surface">
+            <span data-design-text-token="label-sm">Ít đá</span>
+          </button>
+          <button type="button" class="ice-opt rounded-full bg-light-primary text-light-on-primary py-2 px-2 font-label text-label-sm">
+            <span data-design-text-token="label-sm">Vừa đá</span>
+          </button>
+          <button type="button" class="ice-opt rounded-full bg-light-surface-container-low border border-light-outline-variant py-2 px-2 font-label text-label-sm text-light-on-surface">
+            <span data-design-text-token="label-sm">Nhiều đá</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Topping (tuỳ chọn) -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Topping (tuỳ chọn)</h2>
+        <label class="flex items-center gap-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-3 cursor-pointer">
+          <input id="topping-checkbox" type="checkbox" class="rounded text-light-primary focus:ring-light-primary">
+          <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Thạch cà phê (+5.000đ)</span>
+        </label>
+      </section>
+
+      <!-- Số lượng -->
+      <section class="flex items-center justify-between pt-1">
+        <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Số lượng</span>
+        <div class="flex items-center gap-gutter-md">
+          <button id="qty-minus" type="button" aria-label="Giảm số lượng" class="w-9 h-9 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary flex items-center justify-center hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">remove</span>
+          </button>
+          <span id="qty-value" class="font-headline text-title-md text-light-on-surface tabular-nums min-w-[20px] text-center" data-design-text-token="title-md">1</span>
+          <button id="qty-plus" type="button" aria-label="Tăng số lượng" class="w-9 h-9 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary flex items-center justify-center hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Feedback Banner -->
+      <div id="added-toast" hidden role="status" class="rounded-md bg-success text-on-success px-gutter-md py-2.5 flex items-center gap-2 font-label text-label-md">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+        <span data-design-text-token="label-md">Đã thêm vào giỏ hàng!</span>
+      </div>
+    </main>
+
+    <!-- Sticky Bottom CTA -->
+    <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] z-30 bg-light-surface border-t border-light-outline-variant px-gutter-lg py-gutter-md">
+      <button id="add-to-cart-btn" type="button" class="w-full rounded-full bg-light-primary text-light-on-primary py-3.5 font-label text-label-lg shadow-sm hover:bg-light-primary-container transition-colors duration-state-change">
+        <span id="add-btn-label" data-design-text-token="label-lg">Thêm vào giỏ hàng • 35.000đ</span>
+      </button>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      let basePrice = 35000;
+      let toppingPrice = 0;
+      let qty = 1;
+
+      function formatVnd(n) {
+        return n.toLocaleString('vi-VN') + 'đ';
+      }
+
+      function updateTotal() {
+        const total = (basePrice + toppingPrice) * qty;
+        document.getElementById('item-unit-price').textContent = formatVnd(basePrice + toppingPrice);
+        document.getElementById('add-btn-label').textContent = 'Thêm vào giỏ hàng • ' + formatVnd(total);
+      }
+
+      document.querySelectorAll('.size-opt').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          basePrice = Number(btn.dataset.price);
+          document.querySelectorAll('.size-opt').forEach((b) => {
+            const active = b === btn;
+            b.className = active
+              ? 'size-opt rounded-md bg-light-primary text-light-on-primary py-2.5 px-2 flex flex-col items-center gap-0.5 transition-colors duration-state-change'
+              : 'size-opt rounded-md bg-light-surface-container-low border border-light-outline-variant py-2.5 px-2 flex flex-col items-center gap-0.5 text-light-on-surface transition-colors duration-state-change';
+          });
+          updateTotal();
+        });
+      });
+
+      function bindPillGroup(selector) {
+        const btns = document.querySelectorAll(selector);
+        btns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            btns.forEach((b) => {
+              const active = b === btn;
+              b.className = active
+                ? selector.slice(1) + ' rounded-full bg-light-primary text-light-on-primary py-2 px-2 font-label text-label-sm'
+                : selector.slice(1) + ' rounded-full bg-light-surface-container-low border border-light-outline-variant py-2 px-2 font-label text-label-sm text-light-on-surface';
+            });
+          });
+        });
+      }
+
+      bindPillGroup('.sugar-opt');
+      bindPillGroup('.ice-opt');
+
+      document.getElementById('topping-checkbox').addEventListener('change', (e) => {
+        toppingPrice = e.target.checked ? 5000 : 0;
+        updateTotal();
+      });
+
+      document.getElementById('qty-minus').addEventListener('click', () => {
+        if (qty > 1) {
+          qty -= 1;
+          document.getElementById('qty-value').textContent = String(qty);
+          updateTotal();
+        }
+      });
+
+      document.getElementById('qty-plus').addEventListener('click', () => {
+        qty += 1;
+        document.getElementById('qty-value').textContent = String(qty);
+        updateTotal();
+      });
+
+      document.getElementById('add-to-cart-btn').addEventListener('click', () => {
+        document.getElementById('added-toast').hidden = false;
+      });
+
+      const DICT = {
+        'Cà phê sữa đá': ['冰奶咖啡', 'Iced Milk Coffee'],
+        'Chọn size': ['选择杯型', 'Select Size'],
+        'Chọn đường': ['选择甜度', 'Sugar Level'],
+        'Ít đường': ['少糖', 'Less Sugar'],
+        'Vừa đường': ['标准糖', 'Regular Sugar'],
+        'Nhiều đường': ['多糖', 'Extra Sugar'],
+        'Chọn đá': ['选择冰量', 'Ice Level'],
+        'Ít đá': ['少冰', 'Less Ice'],
+        'Vừa đá': ['正常冰', 'Regular Ice'],
+        'Nhiều đá': ['多冰', 'Extra Ice'],
+        'Topping (tuỳ chọn)': ['加料（可选）', 'Topping (Optional)'],
+        'Thạch cà phê (+5.000đ)': ['咖啡冻 (+5.000đ)', 'Coffee Jelly (+5.000đ)'],
+        'Số lượng': ['数量', 'Quantity'],
+        'Đã thêm vào giỏ hàng!': ['已加入购物车！', 'Added to cart!']
+      };
+      const nodes = [];
+      document.querySelectorAll('h1,h2,span').forEach((el) => {
+        if (el.children.length === 0 && !el.classList.contains('material-symbols-outlined')) {
+          const t = el.textContent.trim();
+          if (DICT[t]) nodes.push({ el, vi: t });
+        }
+      });
+      function setLang(lang) {
+        document.documentElement.lang = lang;
+        localStorage.setItem('cafe_lang', lang);
+        nodes.forEach(({ el, vi }) => {
+          el.textContent = lang === 'vi' ? vi : (lang === 'zh' ? DICT[vi][0] : DICT[vi][1]);
+        });
+        const total = (basePrice + toppingPrice) * qty;
+        const prefix = lang === 'zh' ? '加入购物车 • ' : (lang === 'en' ? 'Add to Cart • ' : 'Thêm vào giỏ hàng • ');
+        document.getElementById('add-btn-label').textContent = prefix + formatVnd(total);
+        document.querySelectorAll('.lang-btn').forEach((b) => {
+          const active = b.dataset.lang === lang;
+          b.setAttribute('aria-pressed', String(active));
+          b.className = active
+            ? 'lang-btn px-2 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors'
+            : 'lang-btn px-2 py-0.5 rounded-full text-light-on-primary/90 hover:text-light-on-primary font-label text-label-sm transition-colors';
+        });
+      }
+      document.querySelectorAll('.lang-btn').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+      const saved = localStorage.getItem('cafe_lang');
+      if (saved && saved !== 'vi') setLang(saved);
+    })();
+  </script>
+
+
+</body></html>

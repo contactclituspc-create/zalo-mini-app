@@ -1,0 +1,6 @@
+{
+  "name": "Quán Cafe — POS, Admin & Zalo Mini App",
+  "description": "Hệ thống quản lý quán cà phê đa kênh gồm Zalo Mini App gọi món QR, Web POS thu ngân & tách bill, và Web Admin báo cáo doanh thu, đối soát VietQR, ZNS & phân quyền.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

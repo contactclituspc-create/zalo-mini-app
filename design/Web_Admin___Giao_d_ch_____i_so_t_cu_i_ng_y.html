@@ -1,0 +1,520 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Admin — Giao dịch &amp; Đối soát cuối ngày | Quán Cafe</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3074b904c3dce9ac===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1E6F43',
+        'on-success': '#FFFFFF',
+        'warning': '#A46B0B',
+        'on-warning': '#060606',
+        'light-primary': '#50240A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6B3A1E',
+        'light-on-primary-container': '#EAA581',
+        'light-secondary': '#845400',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB959',
+        'light-on-secondary-container': '#744900',
+        'light-tertiary': '#003639',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004F53',
+        'light-on-tertiary-container': '#82BFC3',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FDF9F4',
+        'light-surface-dim': '#DDD9D5',
+        'light-surface-bright': '#FDF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EE',
+        'light-surface-container': '#F1EDE8',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E6E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#F4DED5',
+        'light-on-surface-variant': '#52443D',
+        'light-outline': '#85746C',
+        'light-outline-variant': '#D7C2B9',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EB',
+        'light-inverse-primary': '#FEB691',
+        'dark-primary': '#FEB691',
+        'dark-on-primary': '#50240A',
+        'dark-primary-container': '#6B3A1E',
+        'dark-on-primary-container': '#EAA581',
+        'dark-secondary': '#FFB959',
+        'dark-on-secondary': '#462B00',
+        'dark-secondary-container': '#9B6400',
+        'dark-on-secondary-container': '#FFF2E7',
+        'dark-tertiary': '#93D1D5',
+        'dark-on-tertiary': '#003739',
+        'dark-tertiary-container': '#004F53',
+        'dark-on-tertiary-container': '#82BFC3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141311',
+        'dark-on-background': '#E6E2DD',
+        'dark-surface': '#141311',
+        'dark-surface-dim': '#141311',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0F0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2B2A27',
+        'dark-surface-container-highest': '#363532',
+        'dark-on-surface': '#E6E2DD',
+        'dark-surface-variant': '#52443D',
+        'dark-on-surface-variant': '#D7C2B9',
+        'dark-outline': '#9F8D85',
+        'dark-outline-variant': '#52443D',
+        'dark-inverse-surface': '#E6E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#875133',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface">
+
+    <!-- Persistent Left Sidebar (Shared Web Admin / POS Shell) -->
+    <aside class="w-64 shrink-0 min-h-screen bg-light-surface-container-lowest border-r border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-xl">
+        <!-- Brand -->
+        <div class="flex items-center gap-gutter-md px-gutter-sm">
+          <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_cafe</span>
+          </div>
+          <div class="min-w-0">
+            <p class="font-headline text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Quán Cafe</p>
+            <p class="font-body text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">POS &amp; Quản trị</p>
+          </div>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Menu quản lý" class="flex flex-col gap-1">
+          <a href="../pos-cashier/PosCashier.html" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">point_of_sale</span>
+            <span data-design-text-token="label-md">Thu ngân &amp; Bàn (POS)</span>
+          </a>
+          <a href="../admin-menu/AdminMenu.html" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">restaurant_menu</span>
+            <span data-design-text-token="label-md">Quản lý thực đơn</span>
+          </a>
+          <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bar_chart</span>
+            <span data-design-text-token="label-md">Báo cáo doanh thu</span>
+          </a>
+          <a href="../admin-reconciliation/AdminReconciliation.html" aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+            <span data-design-text-token="label-md">Giao dịch &amp; Đối soát</span>
+          </a>
+          <a href="../admin-members/AdminMembers.html" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">loyalty</span>
+            <span data-design-text-token="label-md">Hội viên &amp; Voucher</span>
+          </a>
+          <a href="../admin-staff-attendance/AdminStaffAttendance.html" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">admin_panel_settings</span>
+            <span data-design-text-token="label-md">Phân quyền nhân viên</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Staff & Printer Status -->
+      <div class="flex flex-col gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+        <div class="rounded-md bg-light-surface-container-low p-gutter-md flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-success shrink-0" aria-hidden="true"></span>
+          <div class="min-w-0">
+            <p class="font-label text-label-sm text-light-on-surface truncate" data-design-text-token="label-sm">Máy in Bếp / Quầy</p>
+            <p class="font-body text-label-sm text-success truncate" data-design-text-token="label-sm">Sẵn sàng (Tự động)</p>
+          </div>
+        </div>
+        <div class="px-gutter-sm flex items-center justify-between">
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Admin: Minh Quân</span>
+          <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">Quản lý</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Top Header -->
+      <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Giao dịch &amp; Đối soát cuối ngày</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Thu ngân kiểm tra chuyển khoản VietQR thủ công, lưu lịch sử giao dịch và chốt ca</p>
+        </div>
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <div role="group" aria-label="Ngôn ngữ" class="inline-flex items-center rounded-full bg-light-surface-container-low border border-light-outline-variant p-0.5 shrink-0">
+            <button type="button" data-lang="vi" aria-pressed="true" class="lang-btn px-2 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors">VI</button>
+            <button type="button" data-lang="zh" aria-pressed="false" class="lang-btn px-2 py-0.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors">中文</button>
+            <button type="button" data-lang="en" aria-pressed="false" class="lang-btn px-2 py-0.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors">EN</button>
+          </div>
+          <button id="export-btn" type="button" class="inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">table_view</span>
+            <span data-design-text-token="label-md">Xuất Excel đối soát</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-xl flex flex-col gap-gutter-xl">
+
+        <!-- KPI Row -->
+        <section aria-label="Tổng hợp doanh thu ca" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Tổng thu trong ngày</span>
+            <span class="font-headline text-display-lg-mobile text-light-primary tabular-nums" data-design-text-token="display-lg-mobile">8.450.000đ</span>
+            <span class="font-body text-label-sm text-success tabular-nums" data-design-text-token="label-sm">134 giao dịch hoàn tất</span>
+          </article>
+
+          <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Chuyển khoản VietQR</span>
+            <span class="font-headline text-display-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="display-lg-mobile">5.620.000đ</span>
+            <span id="pending-vietqr-note" class="font-body text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">92 đơn • 2 đơn chờ xác nhận</span>
+          </article>
+
+          <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Tiền mặt tại quầy</span>
+            <span class="font-headline text-display-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="display-lg-mobile">2.830.000đ</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">42 đơn • Đã kiểm đếm</span>
+          </article>
+        </section>
+
+        <!-- Main Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left: Transaction History & Manual VietQR Verification (8 cols) -->
+          <section aria-label="Lịch sử giao dịch" class="lg:col-span-8 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Lịch sử giao dịch &amp; Xác nhận VietQR</h2>
+              <div role="tablist" aria-label="Lọc giao dịch" class="flex flex-wrap items-center gap-gutter-sm">
+                <button role="tab" data-filter="all" aria-selected="true" class="tx-tab px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Tất cả</span>
+                </button>
+                <button role="tab" data-filter="pending" aria-selected="false" class="tx-tab px-3.5 py-1.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm hover:bg-light-surface-container-high">
+                  <span data-design-text-token="label-sm">Chờ xác nhận</span>
+                </button>
+                <button role="tab" data-filter="confirmed" aria-selected="false" class="tx-tab px-3.5 py-1.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm hover:bg-light-surface-container-high">
+                  <span data-design-text-token="label-sm">Đã xác nhận</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-light-outline-variant text-light-on-surface-variant font-label">
+                    <th class="py-2.5 pr-3 text-label-sm" data-design-text-token="label-sm">Mã đơn</th>
+                    <th class="py-2.5 px-3 text-label-sm" data-design-text-token="label-sm">Bàn</th>
+                    <th class="py-2.5 px-3 text-label-sm" data-design-text-token="label-sm">Phương thức</th>
+                    <th class="py-2.5 px-3 text-right text-label-sm" data-design-text-token="label-sm">Số tiền</th>
+                    <th class="py-2.5 px-3 text-label-sm" data-design-text-token="label-sm">Trạng thái</th>
+                    <th class="py-2.5 pl-3 text-right text-label-sm" data-design-text-token="label-sm">Thao tác</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant font-body text-body-md">
+                  <tr data-status="pending" class="tx-row">
+                    <td class="py-3 pr-3 font-mono text-mono-md text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-md">#DH001234</td>
+                    <td class="py-3 px-3 whitespace-nowrap" data-design-text-token="body-md">Bàn 05</td>
+                    <td class="py-3 px-3 whitespace-nowrap" data-design-text-token="body-md">VietQR (MB Bank)</td>
+                    <td class="py-3 px-3 text-right font-label text-label-md text-light-primary tabular-nums whitespace-nowrap" data-design-text-token="label-md">68.000đ</td>
+                    <td class="py-3 px-3">
+                      <span class="tx-badge inline-flex px-2.5 py-0.5 rounded-full bg-warning text-on-warning font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">Chờ xác nhận</span>
+                    </td>
+                    <td class="py-3 pl-3 text-right">
+                      <button type="button" class="confirm-tx-btn rounded-full bg-light-primary text-light-on-primary px-3 py-1 font-label text-label-sm hover:bg-light-primary-container whitespace-nowrap">
+                        <span data-design-text-token="label-sm">Xác nhận</span>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr data-status="pending" class="tx-row">
+                    <td class="py-3 pr-3 font-mono text-mono-md text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-md">#DH001235</td>
+                    <td class="py-3 px-3 whitespace-nowrap" data-design-text-token="body-md">Bàn 02</td>
+                    <td class="py-3 px-3 whitespace-nowrap" data-design-text-token="body-md">VietQR (MB Bank)</td>
+                    <td class="py-3 px-3 text-right font-label text-label-md text-light-primary tabular-nums whitespace-nowrap" data-design-text-token="label-md">115.000đ</td>
+                    <td class="py-3 px-3">
+                      <span class="tx-badge inline-flex px-2.5 py-0.5 rounded-full bg-warning text-on-warning font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">Chờ xác nhận</span>
+                    </td>
+                    <td class="py-3 pl-3 text-right">
+                      <button type="button" class="confirm-tx-btn rounded-full bg-light-primary text-light-on-primary px-3 py-1 font-label text-label-sm hover:bg-light-primary-container whitespace-nowrap">
+                        <span data-design-text-token="label-sm">Xác nhận</span>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr data-status="confirmed" class="tx-row">
+                    <td class="py-3 pr-3 font-mono text-mono-md text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-md">#DH001233</td>
+                    <td class="py-3 px-3 whitespace-nowrap" data-design-text-token="body-md">Bàn 08</td>
+                    <td class="py-3 px-3 whitespace-nowrap" data-design-text-token="body-md">Tiền mặt</td>
+                    <td class="py-3 px-3 text-right font-label text-label-md text-light-primary tabular-nums whitespace-nowrap" data-design-text-token="label-md">75.000đ</td>
+                    <td class="py-3 px-3">
+                      <span class="inline-flex px-2.5 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">Đã xác nhận</span>
+                    </td>
+                    <td class="py-3 pl-3 text-right font-body text-label-sm text-light-on-surface-variant tabular-nums whitespace-nowrap" data-design-text-token="label-sm">16:20</td>
+                  </tr>
+
+                  <tr data-status="confirmed" class="tx-row">
+                    <td class="py-3 pr-3 font-mono text-mono-md text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-md">#DH001232</td>
+                    <td class="py-3 px-3 whitespace-nowrap" data-design-text-token="body-md">Mang về</td>
+                    <td class="py-3 px-3 whitespace-nowrap" data-design-text-token="body-md">VietQR (MB Bank)</td>
+                    <td class="py-3 px-3 text-right font-label text-label-md text-light-primary tabular-nums whitespace-nowrap" data-design-text-token="label-md">90.000đ</td>
+                    <td class="py-3 px-3">
+                      <span class="inline-flex px-2.5 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">Đã xác nhận</span>
+                    </td>
+                    <td class="py-3 pl-3 text-right font-body text-label-sm text-light-on-surface-variant tabular-nums whitespace-nowrap" data-design-text-token="label-sm">15:55</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Right: End-of-Day Shift Closing Card (4 cols) -->
+          <section aria-label="Chốt ca cuối ngày" class="lg:col-span-4 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-sm flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">fact_check</span>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Chốt ca cuối ngày</h2>
+            </div>
+
+            <div class="rounded-md bg-light-surface-container-low p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Ca chiều • 14:00 – 22:00</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Thu ngân phụ trách: Thảo Vy</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm border-b border-light-outline-variant pb-gutter-md">
+              <div class="flex justify-between font-body text-body-md">
+                <span class="text-light-on-surface-variant" data-design-text-token="body-md">Tiền mặt đầu ca</span>
+                <span class="tabular-nums text-light-on-surface" data-design-text-token="body-md">1.000.000đ</span>
+              </div>
+              <div class="flex justify-between font-body text-body-md">
+                <span class="text-light-on-surface-variant" data-design-text-token="body-md">Thu tiền mặt trong ca</span>
+                <span class="tabular-nums text-light-on-surface" data-design-text-token="body-md">2.830.000đ</span>
+              </div>
+              <div class="flex justify-between font-title text-title-md pt-1">
+                <span class="text-light-on-surface" data-design-text-token="title-md">Tổng tiền mặt lý thuyết</span>
+                <span class="tabular-nums text-light-primary" data-design-text-token="title-md">3.830.000đ</span>
+              </div>
+            </div>
+
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Tiền mặt thực đếm tại két</span>
+              <input type="text" value="3.830.000đ" class="rounded-md border border-light-outline-variant bg-light-surface px-3 py-2 font-mono text-mono-md text-light-on-surface tabular-nums">
+            </label>
+
+            <div class="flex items-center justify-between rounded-md bg-light-surface-container-low px-3 py-2">
+              <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Chênh lệch đối soát</span>
+              <span class="font-label text-label-md text-success tabular-nums whitespace-nowrap" data-design-text-token="label-md">0đ (Khớp 100%)</span>
+            </div>
+
+            <button id="close-shift-btn" type="button" class="w-full rounded-full bg-light-primary text-light-on-primary py-3 font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Chốt ca &amp; Lưu đối soát</span>
+            </button>
+
+            <div id="shift-toast" hidden role="status" class="rounded-md bg-success text-on-success px-gutter-md py-2 flex items-center gap-2 font-label text-label-sm">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check_circle</span>
+              <span id="shift-toast-text" data-design-text-token="label-sm">Đã lưu biên bản đối soát cuối ngày!</span>
+            </div>
+          </section>
+
+        </div>
+
+      </main>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      let pendingCount = 2;
+      const tabs = document.querySelectorAll('.tx-tab');
+      const rows = document.querySelectorAll('.tx-row');
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const f = tab.dataset.filter;
+          tabs.forEach((t) => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', String(active));
+            t.className = active
+              ? 'tx-tab px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm'
+              : 'tx-tab px-3.5 py-1.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm hover:bg-light-surface-container-high';
+          });
+          rows.forEach((r) => {
+            r.hidden = f !== 'all' && r.dataset.status !== f;
+          });
+        });
+      });
+
+      document.querySelectorAll('.confirm-tx-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const row = btn.closest('.tx-row');
+          row.dataset.status = 'confirmed';
+          const badge = row.querySelector('.tx-badge');
+          badge.className = 'tx-badge inline-flex px-2.5 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm whitespace-nowrap';
+          badge.textContent = 'Đã xác nhận';
+          btn.outerHTML = '<span class="font-body text-label-sm text-light-on-surface-variant tabular-nums whitespace-nowrap" data-design-text-token="label-sm">Vừa xong</span>';
+          pendingCount = Math.max(0, pendingCount - 1);
+          document.getElementById('pending-vietqr-note').textContent = '92 đơn • ' + pendingCount + ' đơn chờ xác nhận';
+        });
+      });
+
+      document.getElementById('close-shift-btn').addEventListener('click', () => {
+        document.getElementById('shift-toast-text').textContent = 'Đã lưu biên bản đối soát cuối ngày!';
+        document.getElementById('shift-toast').hidden = false;
+      });
+
+      document.getElementById('export-btn').addEventListener('click', () => {
+        document.getElementById('shift-toast-text').textContent = 'Đã xuất báo cáo đối soát Excel (.xlsx)!';
+        document.getElementById('shift-toast').hidden = false;
+      });
+    })();
+  </script>
+  <script>
+    (function () {
+      const DICT = {
+        'Thu ngân & Bàn (POS)': ['收银与桌台 (POS)', 'Cashier & Tables (POS)'],
+        'Quản lý thực đơn': ['菜单管理', 'Menu Management'],
+        'Báo cáo doanh thu': ['营收报表', 'Revenue Reports'],
+        'Giao dịch & Đối soát': ['交易与对账', 'Transactions & Recon'],
+        'Hội viên & Voucher': ['会员与优惠券', 'Members & Vouchers'],
+        'Phân quyền nhân viên': ['员工权限', 'Staff Permissions'],
+        'Quản lý': ['经理', 'Manager'],
+        'Giao dịch & Đối soát cuối ngày': ['交易与日终对账', 'Transactions & End-of-Day Recon'],
+        'Thu ngân kiểm tra chuyển khoản VietQR thủ công, lưu lịch sử giao dịch và chốt ca': ['收银员核对 VietQR 转账、保存交易记录并完成交接班', 'Cashiers verify VietQR transfers, log transactions & close shifts'],
+        'Xuất Excel đối soát': ['导出对账 Excel', 'Export Recon Excel'],
+        'Tổng thu trong ngày': ['当日总收款', 'Daily Total'],
+        '134 giao dịch hoàn tất': ['134 笔交易已完成', '134 completed transactions'],
+        'Chuyển khoản VietQR': ['VietQR 转账', 'VietQR Transfer'],
+        '92 đơn • 2 đơn chờ xác nhận': ['92 单 • 2 单待确认', '92 orders • 2 pending'],
+        'Tiền mặt tại quầy': ['柜台现金', 'Cash at Counter'],
+        '42 đơn • Đã kiểm đếm': ['42 单 • 已清点', '42 orders • Counted'],
+        'Lịch sử giao dịch & Xác nhận VietQR': ['交易记录与 VietQR 核对', 'Transaction History & VietQR'],
+        'Tất cả': ['全部', 'All'],
+        'Chờ xác nhận': ['待确认', 'Pending'],
+        'Đã xác nhận': ['已确认', 'Confirmed'],
+        'Mã đơn': ['订单号', 'Order ID'],
+        'Bàn': ['桌台', 'Table'],
+        'Phương thức': ['支付方式', 'Method'],
+        'Số tiền': ['金额', 'Amount'],
+        'Trạng thái': ['状态', 'Status'],
+        'Thao tác': ['操作', 'Action'],
+        'Xác nhận': ['确认', 'Confirm'],
+        'Tiền mặt': ['现金', 'Cash'],
+        'Mang về': ['外带', 'Takeaway'],
+        'Chốt ca cuối ngày': ['日终交接班', 'End-of-Day Shift Closing'],
+        'Ca chiều • 14:00 – 22:00': ['晚班 • 14:00 – 22:00', 'Afternoon Shift • 14:00 – 22:00'],
+        'Thu ngân phụ trách: Thảo Vy': ['当班收银：Thảo Vy', 'Cashier: Thảo Vy'],
+        'Tiền mặt đầu ca': ['开班备用金', 'Opening Cash'],
+        'Thu tiền mặt trong ca': ['本班现金收入', 'Shift Cash Sales'],
+        'Tổng tiền mặt lý thuyết': ['应收现金总额', 'Expected Cash Total'],
+        'Tiền mặt thực đếm tại két': ['钱箱实盘现金', 'Actual Drawer Cash'],
+        'Chênh lệch đối soát': ['对账差异', 'Variance'],
+        '0đ (Khớp 100%)': ['0đ (100% 吻合)', '0đ (100% Match)'],
+        'Chốt ca & Lưu đối soát': ['交班并保存对账', 'Close Shift & Save']
+      };
+      const nodes = [];
+      document.querySelectorAll('h1,h2,h3,p,span,a,button,th,td,label').forEach((el) => {
+        if (el.children.length === 0 && !el.classList.contains('material-symbols-outlined')) {
+          const t = el.textContent.trim();
+          if (DICT[t]) nodes.push({ el, vi: t });
+        }
+      });
+      function setLang(lang) {
+        document.documentElement.lang = lang;
+        localStorage.setItem('cafe_lang', lang);
+        nodes.forEach(({ el, vi }) => {
+          el.textContent = lang === 'vi' ? vi : (lang === 'zh' ? DICT[vi][0] : DICT[vi][1]);
+        });
+        document.querySelectorAll('.lang-btn').forEach((b) => {
+          const active = b.dataset.lang === lang;
+          b.setAttribute('aria-pressed', String(active));
+          b.className = active
+            ? 'lang-btn px-2 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors'
+            : 'lang-btn px-2 py-0.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors';
+        });
+      }
+      document.querySelectorAll('.lang-btn').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+      const saved = localStorage.getItem('cafe_lang');
+      if (saved && saved !== 'vi') setLang(saved);
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,412 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zalo Mini App — Giao hàng &amp; Ví điện tử | Quán Cafe</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3074b904c3dce9ac===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1E6F43',
+        'on-success': '#FFFFFF',
+        'warning': '#A46B0B',
+        'on-warning': '#060606',
+        'light-primary': '#50240A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6B3A1E',
+        'light-on-primary-container': '#EAA581',
+        'light-secondary': '#845400',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB959',
+        'light-on-secondary-container': '#744900',
+        'light-tertiary': '#003639',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004F53',
+        'light-on-tertiary-container': '#82BFC3',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FDF9F4',
+        'light-surface-dim': '#DDD9D5',
+        'light-surface-bright': '#FDF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EE',
+        'light-surface-container': '#F1EDE8',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E6E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#F4DED5',
+        'light-on-surface-variant': '#52443D',
+        'light-outline': '#85746C',
+        'light-outline-variant': '#D7C2B9',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EB',
+        'light-inverse-primary': '#FEB691',
+        'dark-primary': '#FEB691',
+        'dark-on-primary': '#50240A',
+        'dark-primary-container': '#6B3A1E',
+        'dark-on-primary-container': '#EAA581',
+        'dark-secondary': '#FFB959',
+        'dark-on-secondary': '#462B00',
+        'dark-secondary-container': '#9B6400',
+        'dark-on-secondary-container': '#FFF2E7',
+        'dark-tertiary': '#93D1D5',
+        'dark-on-tertiary': '#003739',
+        'dark-tertiary-container': '#004F53',
+        'dark-on-tertiary-container': '#82BFC3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141311',
+        'dark-on-background': '#E6E2DD',
+        'dark-surface': '#141311',
+        'dark-surface-dim': '#141311',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0F0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2B2A27',
+        'dark-surface-container-highest': '#363532',
+        'dark-on-surface': '#E6E2DD',
+        'dark-surface-variant': '#52443D',
+        'dark-on-surface-variant': '#D7C2B9',
+        'dark-outline': '#9F8D85',
+        'dark-outline-variant': '#52443D',
+        'dark-inverse-surface': '#E6E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#875133',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[430px] mx-auto bg-light-surface flex flex-col relative pb-24">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md min-w-0">
+        <a href="../zalo-cart/ZaloCart.html" aria-label="Quay lại" class="w-9 h-9 rounded-full bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center text-light-on-surface shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <div class="min-w-0">
+          <h1 class="font-headline text-headline-md text-light-on-surface truncate" data-design-text-token="headline-md">Đặt hàng đa kênh</h1>
+          <p class="font-body text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">Tại bàn • Pickup • Giao hàng</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <div role="group" aria-label="Ngôn ngữ" class="inline-flex items-center rounded-full bg-light-surface-container-low border border-light-outline-variant p-0.5">
+          <button type="button" data-lang="vi" aria-pressed="true" class="lang-btn px-2 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors">VI</button>
+          <button type="button" data-lang="zh" aria-pressed="false" class="lang-btn px-2 py-0.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors">中文</button>
+          <button type="button" data-lang="en" aria-pressed="false" class="lang-btn px-2 py-0.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors">EN</button>
+        </div>
+
+        <!-- Zalo Capsule -->
+        <div class="inline-flex items-center gap-1 rounded-full bg-light-surface-container-low border border-light-outline-variant px-2.5 py-1 shrink-0" aria-label="Điều khiển Zalo Mini App">
+          <button type="button" aria-label="Tùy chọn" class="p-0.5 text-light-on-surface hover:text-light-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">more_horiz</span>
+          </button>
+          <span class="w-px h-3.5 bg-light-outline-variant" aria-hidden="true"></span>
+          <button type="button" aria-label="Đóng Mini App" class="p-0.5 text-light-on-surface hover:text-light-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-gutter-lg pt-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Channel Switcher -->
+      <div role="tablist" aria-label="Chọn hình thức nhận món" class="grid grid-cols-3 gap-1 p-1 rounded-full bg-light-surface-container">
+        <button role="tab" data-mode="dinein" aria-selected="false" class="mode-tab py-2 px-2 rounded-full text-light-on-surface-variant font-label text-label-sm">
+          <span data-design-text-token="label-sm">Tại bàn QR</span>
+        </button>
+        <button role="tab" data-mode="pickup" aria-selected="false" class="mode-tab py-2 px-2 rounded-full text-light-on-surface-variant font-label text-label-sm">
+          <span data-design-text-token="label-sm">Mang về</span>
+        </button>
+        <button role="tab" data-mode="delivery" aria-selected="true" class="mode-tab py-2 px-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm shadow-sm">
+          <span data-design-text-token="label-sm">Giao hàng</span>
+        </button>
+      </div>
+
+      <!-- Google Maps Distance & Shipping Fee Card -->
+      <section id="delivery-card" aria-label="Địa chỉ và phí giao hàng Google Maps" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-2">
+          <div class="flex items-start gap-2.5 min-w-0">
+            <span class="material-symbols-outlined text-[22px] text-light-primary mt-0.5 shrink-0" aria-hidden="true">location_on</span>
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">128 Nguyễn Huệ, Quận 1</p>
+              <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Anh Minh • 0903 456 789</p>
+            </div>
+          </div>
+          <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm shrink-0" data-design-text-token="label-sm">Google Maps</span>
+        </div>
+
+        <div class="rounded-md bg-light-surface-container-low p-gutter-md flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[20px] text-light-secondary" aria-hidden="true">two_wheeler</span>
+            <div>
+              <p class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">Khoảng cách: 2,4 km</p>
+              <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Đối tác giao: GrabExpress / Ahamove</p>
+            </div>
+          </div>
+          <span id="ship-fee-badge" class="font-label text-label-lg text-light-primary tabular-nums" data-design-text-token="label-lg">15.000đ</span>
+        </div>
+      </section>
+
+      <!-- Multi-Method E-Wallet Payment -->
+      <section aria-label="Thanh toán ví điện tử tự động" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-2">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Thanh toán tự động</h2>
+          <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm" data-design-text-token="label-sm">Xác nhận 0s</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" data-wallet="MoMo" class="wallet-btn rounded-md bg-light-primary text-light-on-primary p-3 flex items-center gap-2 font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_balance_wallet</span>
+            <span data-design-text-token="label-md">Ví MoMo</span>
+          </button>
+          <button type="button" data-wallet="ZaloPay" class="wallet-btn rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface p-3 flex items-center gap-2 font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">payments</span>
+            <span data-design-text-token="label-md">ZaloPay</span>
+          </button>
+          <button type="button" data-wallet="VNPay-QR" class="wallet-btn rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface p-3 flex items-center gap-2 font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">qr_code_2</span>
+            <span data-design-text-token="label-md">VNPay-QR</span>
+          </button>
+          <button type="button" data-wallet="VietQR" class="wallet-btn rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface p-3 flex items-center gap-2 font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">account_balance</span>
+            <span data-design-text-token="label-md">VietQR</span>
+          </button>
+        </div>
+
+        <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Hệ thống tự động đối soát &amp; gửi ZNS xác nhận ngay khi thanh toán thành công, không cần thu ngân duyệt tay.</p>
+      </section>
+
+      <!-- Live Order & ZNS Tracking -->
+      <section aria-label="Theo dõi trạng thái đơn" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Theo dõi món &amp; ZNS</h2>
+          <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">+8 điểm VIP</span>
+        </div>
+        <div class="grid grid-cols-3 gap-2 text-center">
+          <div class="rounded-md bg-light-surface-container-low p-2 flex flex-col items-center gap-1">
+            <span class="material-symbols-outlined text-[20px] text-success" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Đã thanh toán</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low p-2 flex flex-col items-center gap-1">
+            <span class="material-symbols-outlined text-[20px] text-light-secondary" aria-hidden="true">local_cafe</span>
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Đang pha chế</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low p-2 flex flex-col items-center gap-1">
+            <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">delivery_dining</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Đang giao</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Totals -->
+      <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-1.5">
+        <div class="flex justify-between font-body text-body-md text-light-on-surface-variant">
+          <span data-design-text-token="body-md">Tiền món (2 ly)</span>
+          <span class="tabular-nums" data-design-text-token="body-md">70.000đ</span>
+        </div>
+        <div class="flex justify-between font-body text-body-md text-light-on-surface-variant">
+          <span data-design-text-token="body-md">Phí giao hàng (2,4 km)</span>
+          <span id="ship-summary" class="tabular-nums" data-design-text-token="body-md">15.000đ</span>
+        </div>
+        <div class="flex justify-between font-headline text-headline-md text-light-on-surface pt-1 border-t border-light-outline-variant">
+          <span data-design-text-token="headline-md">Tổng thanh toán</span>
+          <span id="grand-total" class="text-light-primary tabular-nums" data-design-text-token="headline-md">85.000đ</span>
+        </div>
+      </section>
+
+      <div id="order-toast" hidden role="status" class="rounded-md bg-success text-on-success px-gutter-md py-2.5 flex items-center gap-2 font-label text-label-md">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+        <span id="order-toast-text" data-design-text-token="label-md">Thanh toán MoMo thành công! Đã gửi ZNS xác nhận.</span>
+      </div>
+
+    </main>
+
+    <!-- Sticky Bottom CTA -->
+    <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] z-30 bg-light-surface border-t border-light-outline-variant px-gutter-lg py-gutter-md">
+      <button id="pay-now-btn" type="button" class="w-full rounded-full bg-light-primary text-light-on-primary py-3.5 font-label text-label-lg shadow-sm hover:bg-light-primary-container transition-colors duration-state-change">
+        <span id="pay-btn-text" data-design-text-token="label-lg">Thanh toán MoMo • 85.000đ</span>
+      </button>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      let currentWallet = 'MoMo';
+      let shipFee = 15000;
+      const base = 70000;
+
+      function fmt(n) { return n.toLocaleString('vi-VN') + 'đ'; }
+      function syncUI() {
+        const total = base + shipFee;
+        document.getElementById('ship-summary').textContent = fmt(shipFee);
+        document.getElementById('grand-total').textContent = fmt(total);
+        document.getElementById('pay-btn-text').textContent = 'Thanh toán ' + currentWallet + ' • ' + fmt(total);
+      }
+
+      document.querySelectorAll('.mode-tab').forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const mode = tab.dataset.mode;
+          document.querySelectorAll('.mode-tab').forEach((t) => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', String(active));
+            t.className = active
+              ? 'mode-tab py-2 px-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm shadow-sm'
+              : 'mode-tab py-2 px-2 rounded-full text-light-on-surface-variant font-label text-label-sm';
+          });
+          document.getElementById('delivery-card').hidden = mode !== 'delivery';
+          shipFee = mode === 'delivery' ? 15000 : 0;
+          syncUI();
+        });
+      });
+
+      document.querySelectorAll('.wallet-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentWallet = btn.dataset.wallet;
+          document.querySelectorAll('.wallet-btn').forEach((b) => {
+            const active = b === btn;
+            b.className = active
+              ? 'wallet-btn rounded-md bg-light-primary text-light-on-primary p-3 flex items-center gap-2 font-label text-label-md'
+              : 'wallet-btn rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface p-3 flex items-center gap-2 font-label text-label-md';
+          });
+          syncUI();
+        });
+      });
+
+      document.getElementById('pay-now-btn').addEventListener('click', () => {
+        document.getElementById('order-toast-text').textContent = 'Thanh toán ' + currentWallet + ' tự động thành công! Đã gửi ZNS xác nhận.';
+        document.getElementById('order-toast').hidden = false;
+      });
+
+      const DICT = {
+        'Đặt hàng đa kênh': ['全渠道下单', 'Omnichannel Order'],
+        'Tại bàn • Pickup • Giao hàng': ['堂食 • 自提 • 外卖配送', 'Dine-in • Pickup • Delivery'],
+        'Tại bàn QR': ['扫码堂食', 'QR Dine-in'],
+        'Mang về': ['到店自提', 'Pickup'],
+        'Giao hàng': ['外卖配送', 'Delivery'],
+        'Khoảng cách: 2,4 km': ['距离：2.4 公里', 'Distance: 2.4 km'],
+        'Đối tác giao: GrabExpress / Ahamove': ['配送伙伴：GrabExpress / Ahamove', 'Courier: GrabExpress / Ahamove'],
+        'Thanh toán tự động': ['自动支付确认', 'Auto Payment'],
+        'Xác nhận 0s': ['0秒确认', '0s Confirm'],
+        'Ví MoMo': ['MoMo 钱包', 'MoMo Wallet'],
+        'Hệ thống tự động đối soát & gửi ZNS xác nhận ngay khi thanh toán thành công, không cần thu ngân duyệt tay.': ['支付成功后系统自动对账并发送 ZNS 通知，无需收银员手动确认。', 'Auto-reconciles and sends ZNS confirmation immediately upon payment.'],
+        'Theo dõi món & ZNS': ['订单与 ZNS 追踪', 'Order & ZNS Tracking'],
+        '+8 điểm VIP': ['+8 VIP 积分', '+8 VIP pts'],
+        'Đã thanh toán': ['已支付', 'Paid'],
+        'Đang pha chế': ['制作中', 'Brewing'],
+        'Đang giao': ['配送中', 'Delivering'],
+        'Tiền món (2 ly)': ['饮品金额（2杯）', 'Subtotal (2 cups)'],
+        'Phí giao hàng (2,4 km)': ['配送费（2.4 km）', 'Delivery Fee (2.4 km)'],
+        'Tổng thanh toán': ['应付总额', 'Total Payment']
+      };
+      const nodes = [];
+      document.querySelectorAll('h1,h2,p,span').forEach((el) => {
+        if (el.children.length === 0 && !el.classList.contains('material-symbols-outlined')) {
+          const t = el.textContent.trim();
+          if (DICT[t]) nodes.push({ el, vi: t });
+        }
+      });
+      function setLang(lang) {
+        document.documentElement.lang = lang;
+        localStorage.setItem('cafe_lang', lang);
+        nodes.forEach(({ el, vi }) => {
+          el.textContent = lang === 'vi' ? vi : (lang === 'zh' ? DICT[vi][0] : DICT[vi][1]);
+        });
+        const total = base + shipFee;
+        const prefix = lang === 'zh' ? '立即支付 ' : (lang === 'en' ? 'Pay with ' : 'Thanh toán ');
+        document.getElementById('pay-btn-text').textContent = prefix + currentWallet + ' • ' + fmt(total);
+        document.querySelectorAll('.lang-btn').forEach((b) => {
+          const active = b.dataset.lang === lang;
+          b.setAttribute('aria-pressed', String(active));
+          b.className = active
+            ? 'lang-btn px-2 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors'
+            : 'lang-btn px-2 py-0.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors';
+        });
+      }
+      document.querySelectorAll('.lang-btn').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+      const saved = localStorage.getItem('cafe_lang');
+      if (saved && saved !== 'vi') setLang(saved);
+    })();
+  </script>
+
+
+</body></html>
